@@ -1,0 +1,7 @@
+# Bu depo HERKESE AÇIK: yalnız yayınlanacak medya, kuyruk ve betik girer.
+.env*
+*.key
+*.pem
+.DS_Store
+__pycache__/
+yerel/
