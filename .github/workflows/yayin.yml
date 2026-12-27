@@ -1,0 +1,29 @@
+# Zamanı gelen onaylı öğeleri paylaşır. Herkese açık depoda dakikası ücretsizdir.
+# Turlar (TR): 09.00–22.59 arası 20 dakikada bir. 3 saatten çok geciken öğe paylaşılmaz.
+name: yayin
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "7,27,47 6-19 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: yayin
+  cancel-in-progress: false
+jobs:
+  paylas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: arac
+      - name: Paylaş
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          if [ -z "$IG_TOKEN" ]; then echo "Anahtar henüz kurulmadı"; exit 0; fi
+          git config user.name "tarih-ogren-ig"
+          git config user.email "actions@users.noreply.github.com"
+          python3 -I arac/ig.py zamanlayici
