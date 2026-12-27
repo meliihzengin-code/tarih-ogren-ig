@@ -7,7 +7,7 @@ Değiştiren: zamanlayici [--kuru] [--simdi="YYYY-MM-DD HH:MM"]   zamanı gelen 
             yanitla <yorum_id> "metin" --evet | gizle <yorum_id> --evet
 
 Kuyruk öğesi: {"id", "tur": gorsel|kaydirmali|reels|hikaye, "zaman": "YYYY-MM-DD HH:MM" (TR),
-               "medya": ["medya/2027-01/a.jpg"] ya da ["surum:reel-1.mp4"], "aciklama", "alt", "kapak_ms", "onay": true}
+               "medya": ["medya/2027-01/a.jpg"] ya da ["surum:reel-1.mp4"], "aciklama", "alt", "kapak_ms", "yapay", "onay": true}
 JPEG depodan (raw adresi) çekilir; MP4 doğrudan Meta'ya yüklenir (GitHub sürümü "medya" eki).
 Anahtar: Mac'te Anahtar Zinciri, bulutta IG_TOKEN gizli alanı. Ekrana ve dosyaya yazılmaz.
 """
@@ -162,12 +162,19 @@ def kap(yol, **p):
     uid = HESAP["ig_id"]
     if yol.startswith("surum:"):
         bayt = video(yol)
-        k = api(f"{uid}/media", veri={"upload_type": "resumable", **p})["id"]
         t = anahtar()
-        req = urllib.request.Request(f"https://rupload.facebook.com/ig-api-upload/v24.0/{k}", data=bayt, method="POST",
-                                     headers={"Authorization": f"OAuth {t}", "offset": "0", "file_size": str(len(bayt))})
-        if not _iste(req, t, 600).get("success"):
-            raise Hata("video yüklenemedi")
+        for deneme in range(4):   # Meta ara sıra "ProcessingFailedError" verir; yayın değil hazırlık olduğu için yeniden denemek güvenli
+            k = api(f"{uid}/media", veri={"upload_type": "resumable", **p})["id"]
+            req = urllib.request.Request(f"https://rupload.facebook.com/ig-api-upload/v24.0/{k}", data=bayt, method="POST",
+                                         headers={"Authorization": f"OAuth {t}", "offset": "0", "file_size": str(len(bayt))})
+            try:
+                if not _iste(req, t, 600).get("success"):
+                    raise Hata("video yüklenemedi")
+                break
+            except (Hata, Belirsiz):
+                if deneme == 3:
+                    raise
+                time.sleep(20 * (deneme + 1))
         bekle(k, 600)
     else:
         p.pop("media_type", None) if p.get("media_type") == "VIDEO" else None
@@ -186,6 +193,8 @@ def hazirla(o):
         return kap(m[0], media_type="STORIES")
     if o["tur"] == "reels":
         ek = {"thumb_offset": str(o["kapak_ms"])} if o.get("kapak_ms") is not None else {}
+        if o.get("yapay"):   # yapay ses/gerçekçi görüntü: Instagram'ın yapay zekâ etiketi
+            ek["is_ai_generated"] = "true"
         return kap(m[0], media_type="REELS", caption=a, share_to_feed="true", **ek)
     cocuk = [kap(y, is_carousel_item="true", **({"media_type": "VIDEO"} if y.startswith("surum:") else {})) for y in m]
     k = api(f"{HESAP['ig_id']}/media", veri={"media_type": "CAROUSEL", "children": ",".join(cocuk), "caption": a})["id"]
