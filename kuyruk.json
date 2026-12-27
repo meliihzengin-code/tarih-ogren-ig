@@ -10,5 +10,55 @@
   "kapak_ms": 1000,
   "yapay": true,
   "onay": true
+ },
+ {
+  "id": "2026-12-28-hikaye-1",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 12:00",
+  "medya": [
+   "medya/2026-12/2812-hikaye-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2026-12-28-hikaye-2",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 12:01",
+  "medya": [
+   "medya/2026-12/2812-hikaye-2.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2026-12-28-hikaye-3",
+  "tur": "hikaye",
+  "zaman": "2026-12-28 12:02",
+  "medya": [
+   "medya/2026-12/2812-hikaye-3.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2026-12-28-soru10",
+  "tur": "reels",
+  "zaman": "2026-12-28 15:00",
+  "medya": [
+   "surum:2812-soru10.mp4"
+  ],
+  "kapak_ms": 500,
+  "onay": true,
+  "aciklama": "10 soru, her biri 2 saniye. Kaç yaptın? ⏳\n\nSon üç soru en çok karışanlar: Lale Devri, Tanzimat, Islahat.\n\nPuanını yaz, hangi soruda takıldığını da söyle.\n\nTarih Öğren, App Store ve Google Play'de. Bağlantı profilde.\n\n#tarih #kpsstarih #ags #yks #tarihsoruları"
+ },
+ {
+  "id": "2026-12-28-anadolu-hisari",
+  "tur": "kaydirmali",
+  "zaman": "2026-12-28 19:30",
+  "medya": [
+   "medya/2026-12/2812-gonderi-1.jpg",
+   "medya/2026-12/2812-gonderi-2.jpg"
+  ],
+  "onay": true,
+  "alt": "Anadolu Hisarı'nı Yıldırım Bayezid, Rumeli Hisarı'nı Fatih Sultan Mehmed yaptırdı",
+  "aciklama": "Boğaz'da iki hisar var, iki ayrı padişah yaptırdı. 🏰\n\nAnadolu Hisarı: Yıldırım Bayezid\nRumeli Hisarı: Fatih Sultan Mehmed, 1452\n\nSınavda ikisi sık karışır. Kaydet, tekrar ederken lazım olur.\n\n#tarih #kpsstarih #ags #yks #istanbul"
  }
 ]
