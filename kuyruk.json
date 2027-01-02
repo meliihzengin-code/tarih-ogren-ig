@@ -60,5 +60,4002 @@
   "onay": true,
   "alt": "Anadolu Hisarı'nı Yıldırım Bayezid, Rumeli Hisarı'nı Fatih Sultan Mehmed yaptırdı",
   "aciklama": "Boğaz'da iki hisar var, iki ayrı padişah yaptırdı. 🏰\n\nAnadolu Hisarı: Yıldırım Bayezid\nRumeli Hisarı: Fatih Sultan Mehmed, 1452\n\nSınavda ikisi sık karışır. Kaydet, tekrar ederken lazım olur.\n\n#tarih #kpsstarih #ags #yks #istanbul"
+ },
+ {
+  "id": "2027-01-03-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-03 10:00",
+  "medya": [
+   "medya/2027-01/p60-01-k1-1.jpg",
+   "medya/2027-01/p60-01-k1-2.jpg",
+   "medya/2027-01/p60-01-k1-3.jpg",
+   "medya/2027-01/p60-01-k1-4.jpg",
+   "medya/2027-01/p60-01-k1-5.jpg",
+   "medya/2027-01/p60-01-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "31 Mart Vakası martta olmadı. 🔍\n\nSınavda “mart” görünce hemen atlama. Adı mart, kendisi nisan. Adı seni yanıltan başka bir tarih olayı var mı?\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-01-03-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-03 12:00",
+  "medya": [
+   "medya/2027-01/p60-01-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-03-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-03 15:00",
+  "medya": [
+   "medya/2027-01/p60-01-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Mimar Sinan’ın ustalık eseri Süleymaniye değil. ⏳\n\nÇoğu kişi Süleymaniye diyor. Oysa onun adı “kalfalık” eseri. Ustalık eseri Edirne’de: Selimiye. Sence hangisi daha etkileyici?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Süleymaniye",
+   "Selimiye"
+  ],
+  "alt": "Mimar Sinan’ın ustalık eseri Süleymaniye değil. Hangisi?"
+ },
+ {
+  "id": "2027-01-03-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-03 19:00",
+  "medya": [
+   "medya/2027-01/p60-01-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-03-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-03 19:30",
+  "medya": [
+   "medya/2027-01/p60-01-k2-1.jpg",
+   "medya/2027-01/p60-01-k2-2.jpg",
+   "medya/2027-01/p60-01-k2-3.jpg",
+   "medya/2027-01/p60-01-k2-4.jpg",
+   "medya/2027-01/p60-01-k2-5.jpg",
+   "medya/2027-01/p60-01-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı’nın borcu 100 yıl sonra bitti. 👀\n\nİlk borç 1854, son taksit 1954. Arada bir imparatorluk yıkıldı, bir cumhuriyet kuruldu. Borcun ayrılan devletlere bölünmesi sence adil miydi?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Adildi",
+   "Değildi"
+  ]
+ },
+ {
+  "id": "2027-01-04-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-04 10:00",
+  "medya": [
+   "medya/2027-01/p60-02-k1-1.jpg",
+   "medya/2027-01/p60-02-k1-2.jpg",
+   "medya/2027-01/p60-02-k1-3.jpg",
+   "medya/2027-01/p60-02-k1-4.jpg",
+   "medya/2027-01/p60-02-k1-5.jpg",
+   "medya/2027-01/p60-02-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“Kemal” adını ona ailesi vermedi. 📌\n\n“Kemal” adının arkasında bir matematik öğretmeni var. Ailesi değil, Harbiye hiç değil. Sende iz bırakan öğretmeni yaz, belki o da görür.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-01-04-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-04 12:00",
+  "medya": [
+   "medya/2027-01/p60-02-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-04-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-04 15:00",
+  "medya": [
+   "medya/2027-01/p60-02-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İlk Türk devleti Göktürkler değil. 🤔\n\nBilinen ilk Türk devleti Asya Hun Devleti. Göktürklerin ilki başka: “Türk” adını resmî devlet adı yapan ilk devlet onlar. Bu ikisini hiç karıştırdın mı?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Karıştırdım",
+   "Hiç karıştırmadım"
+  ],
+  "alt": "İlk Türk devleti Göktürkler değil. Adı seni kandırmasın."
+ },
+ {
+  "id": "2027-01-04-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-04 19:00",
+  "medya": [
+   "medya/2027-01/p60-02-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-04-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-04 19:30",
+  "medya": [
+   "medya/2027-01/p60-02-k2-1.jpg",
+   "medya/2027-01/p60-02-k2-2.jpg",
+   "medya/2027-01/p60-02-k2-3.jpg",
+   "medya/2027-01/p60-02-k2-4.jpg",
+   "medya/2027-01/p60-02-k2-5.jpg",
+   "medya/2027-01/p60-02-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Uçaktan atılan ilk bomba kimin topraklarına düştü? 🧠\n\nUçağın savaşta silaha dönüştüğü yer Trablusgarp. Yıl 1911, karşısında Osmanlı var. Bunu daha önce duymuş muydun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Duymuştum",
+   "İlk kez duydum"
+  ]
+ },
+ {
+  "id": "2027-01-05-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-05 10:00",
+  "medya": [
+   "medya/2027-01/p60-03-k1-1.jpg",
+   "medya/2027-01/p60-03-k1-2.jpg",
+   "medya/2027-01/p60-03-k1-3.jpg",
+   "medya/2027-01/p60-03-k1-4.jpg",
+   "medya/2027-01/p60-03-k1-5.jpg",
+   "medya/2027-01/p60-03-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Alparslan bir imparatoru esir aldı. 🔍\n\nMalazgirt kapıyı açtı, 1453 çağ kapattı. Sence hangisi tarihi daha çok değiştirdi?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Malazgirt",
+   "İstanbul’un fethi"
+  ]
+ },
+ {
+  "id": "2027-01-05-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-05 12:00",
+  "medya": [
+   "medya/2027-01/p60-03-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-05-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-05 15:00",
+  "medya": [
+   "medya/2027-01/p60-03-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“Üçgen” kelimesini Atatürk’ün kitabında gör. ⏳\n\nAtatürk 1937’de bir geometri kitabı yazdı. Açı, üçgen, kenar, çap gibi terimleri bu kitapta kullandı. Matematikte en sevdiğin konu neydi? (Fotoğraf: İstanbul Hukuk Fakültesi, 1930)\n\n#tarih #kpsstarih #ags",
+  "alt": "“Üçgen” kelimesini Atatürk’ün kitabında gör. Açı, kenar, çap da orada."
+ },
+ {
+  "id": "2027-01-05-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-05 19:00",
+  "medya": [
+   "medya/2027-01/p60-03-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-05-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-05 19:30",
+  "medya": [
+   "medya/2027-01/p60-03-k2-1.jpg",
+   "medya/2027-01/p60-03-k2-2.jpg",
+   "medya/2027-01/p60-03-k2-3.jpg",
+   "medya/2027-01/p60-03-k2-4.jpg",
+   "medya/2027-01/p60-03-k2-5.jpg",
+   "medya/2027-01/p60-03-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Amasya, Erzurum, Sivas. Hangisi ne dedi? 👀\n\nAmasya çağırır, Erzurum reddeder, Sivas birleştirir. Bunu kaydet, deneme öncesi bir kez bak. En çok hangisinde takılıyorsun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Amasya",
+   "Erzurum",
+   "Sivas"
+  ]
+ },
+ {
+  "id": "2027-01-06-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-06 10:00",
+  "medya": [
+   "medya/2027-01/p60-04-k1-1.jpg",
+   "medya/2027-01/p60-04-k1-2.jpg",
+   "medya/2027-01/p60-04-k1-3.jpg",
+   "medya/2027-01/p60-04-k1-4.jpg",
+   "medya/2027-01/p60-04-k1-5.jpg",
+   "medya/2027-01/p60-04-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Attila Roma’nın kapısına geldi ve geri döndü. 📌\n\nAttila ile Papa I. Leo 452’de görüştü, sonra Hun ordusu döndü. Sence o görüşmede ne konuşuldu? Tahminini yaz.\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-01-06-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-06 12:00",
+  "medya": [
+   "medya/2027-01/p60-04-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-06-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-06 15:00",
+  "medya": [
+   "medya/2027-01/p60-04-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Lale Devri bir yenilgiyle başladı. 🤔\n\n1718’de Pasarofça imzalandı, Belgrad kaybedildi. Ardından 12 yıllık barış ve Lale Devri. 1730’da Patrona Halil İsyanı hepsini bitirdi. O dönemde yaşamak ister miydin?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "İsterdim",
+   "İstemezdim"
+  ],
+  "alt": "Lale Devri bir yenilgiyle başladı. Sonu da isyanla bitti."
+ },
+ {
+  "id": "2027-01-06-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-06 19:00",
+  "medya": [
+   "medya/2027-01/p60-04-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-06-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-06 19:30",
+  "medya": [
+   "medya/2027-01/p60-04-k2-1.jpg",
+   "medya/2027-01/p60-04-k2-2.jpg",
+   "medya/2027-01/p60-04-k2-3.jpg",
+   "medya/2027-01/p60-04-k2-4.jpg",
+   "medya/2027-01/p60-04-k2-5.jpg",
+   "medya/2027-01/p60-04-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türkiye, Fransa’yı mahkemede yendi. 🧠\n\nDaha dört yaşını doldurmamış bir cumhuriyet, Fransa’ya karşı Lahey’de haklı çıktı. Bu davayı okulda duymuş muydun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Evet",
+   "Hayır, ilk kez"
+  ]
+ },
+ {
+  "id": "2027-01-07-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-07 10:00",
+  "medya": [
+   "medya/2027-01/p60-05-k1-1.jpg",
+   "medya/2027-01/p60-05-k1-2.jpg",
+   "medya/2027-01/p60-05-k1-3.jpg",
+   "medya/2027-01/p60-05-k1-4.jpg",
+   "medya/2027-01/p60-05-k1-5.jpg",
+   "medya/2027-01/p60-05-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı’da taht kime kalırdı? 🔍\n\nEn güçlü oğul mu, en yaşlı üye mi? Osmanlı ikisini de denedi. Sen olsan hangisini seçerdin?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "En yaşlı",
+   "En güçlü",
+   "Padişahın seçtiği"
+  ]
+ },
+ {
+  "id": "2027-01-07-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-07 12:00",
+  "medya": [
+   "medya/2027-01/p60-05-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-07-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-07 15:00",
+  "medya": [
+   "medya/2027-01/p60-05-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "18 Mart zaferi karada kazanılmadı. ⏳\n\nNusret’in döktüğü mayınlar İtilaf donanmasını durdurdu. Kara savaşları bundan sonra başladı. Çanakkale’ye hiç gittin mi?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Gittim",
+   "Henüz gitmedim"
+  ],
+  "alt": "18 Mart zaferi karada kazanılmadı. Denizde, mayınlarla."
+ },
+ {
+  "id": "2027-01-07-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-07 19:00",
+  "medya": [
+   "medya/2027-01/p60-05-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-07-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-07 19:30",
+  "medya": [
+   "medya/2027-01/p60-05-k2-1.jpg",
+   "medya/2027-01/p60-05-k2-2.jpg",
+   "medya/2027-01/p60-05-k2-3.jpg",
+   "medya/2027-01/p60-05-k2-4.jpg",
+   "medya/2027-01/p60-05-k2-5.jpg",
+   "medya/2027-01/p60-05-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bu harita neredeyse bin yıllık. 👀\n\nBin yıla yakın önce çizilmiş, yuvarlak bir Türk dünyası. Kaşgarlı Mahmud’un haritasını ilk kez mi görüyorsun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "İlk kez",
+   "Daha önce gördüm"
+  ]
+ },
+ {
+  "id": "2027-01-08-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-08 10:00",
+  "medya": [
+   "medya/2027-01/p60-06-k1-1.jpg",
+   "medya/2027-01/p60-06-k1-2.jpg",
+   "medya/2027-01/p60-06-k1-3.jpg",
+   "medya/2027-01/p60-06-k1-4.jpg",
+   "medya/2027-01/p60-06-k1-5.jpg",
+   "medya/2027-01/p60-06-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bu adam bir örgüt önerdi. Kendi ülkesi katılmadı. 📌\n\nWilson İlkeleri 8 Ocak 1918’de açıklandı. Öneren ülke, önerdiği örgüte girmedi. Katılsaydı ikinci savaş yine çıkar mıydı?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Yine çıkardı",
+   "Çıkmazdı"
+  ]
+ },
+ {
+  "id": "2027-01-08-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-08 12:00",
+  "medya": [
+   "medya/2027-01/p60-06-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-08-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-08 15:00",
+  "medya": [
+   "medya/2027-01/p60-06-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Et yemeyi yasaklayan bir din seçtiler. 🤔\n\nUygurlar Bögü Kağan döneminde Maniheizmi benimsedi. Mani dini et yemeyi yasaklıyordu. Savaşçılığın zayıfladığı, şehir hayatının güçlendiği kabul edilir. Sence kazandılar mı, kaybettiler mi?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Kazandılar",
+   "Kaybettiler"
+  ],
+  "alt": "Et yemeyi yasaklayan bir din seçtiler. Savaşçı bir toplum için zor karar."
+ },
+ {
+  "id": "2027-01-08-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-08 19:00",
+  "medya": [
+   "medya/2027-01/p60-06-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-08-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-08 19:30",
+  "medya": [
+   "medya/2027-01/p60-06-k2-1.jpg",
+   "medya/2027-01/p60-06-k2-2.jpg",
+   "medya/2027-01/p60-06-k2-3.jpg",
+   "medya/2027-01/p60-06-k2-4.jpg",
+   "medya/2027-01/p60-06-k2-5.jpg",
+   "medya/2027-01/p60-06-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Rus ordusu kuşatıldı. Sonra barış yapıldı. 🧠\n\nOrdu kuşatılmış, karar Baltacı’da. Barış mı, savaş mı? Onun yerinde olsan ne yapardın?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Barış yapardım",
+   "Savaşa devam"
+  ]
+ },
+ {
+  "id": "2027-01-09-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-09 10:00",
+  "medya": [
+   "medya/2027-01/p60-07-k1-1.jpg",
+   "medya/2027-01/p60-07-k1-2.jpg",
+   "medya/2027-01/p60-07-k1-3.jpg",
+   "medya/2027-01/p60-07-k1-4.jpg",
+   "medya/2027-01/p60-07-k1-5.jpg",
+   "medya/2027-01/p60-07-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İlk Türk donanmasını Osmanlı kurmadı. 🔍\n\nİlk Türk donanmasının adresi İzmir, kurucusu Çaka Bey. Bu hikâyeyi bilen İzmirli var mı? Nereden takip ettiğini yaz.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-01-09-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-09 12:00",
+  "medya": [
+   "medya/2027-01/p60-07-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-09-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-09 15:00",
+  "medya": [
+   "medya/2027-01/p60-07-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Saltanat ve halifelik aynı gün kalkmadı. ⏳\n\nSaltanat 1922, halifelik 1924. Arada halifeyi TBMM seçti: Abdülmecit Efendi. Sınavda bu ikisini ayırabiliyor musun?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Ayırıyorum",
+   "Karışıyor"
+  ],
+  "alt": "Saltanat ve halifelik aynı gün kalkmadı. Arada 16 ay var."
+ },
+ {
+  "id": "2027-01-09-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-09 19:00",
+  "medya": [
+   "medya/2027-01/p60-07-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-09-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-09 19:30",
+  "medya": [
+   "medya/2027-01/p60-07-k2-1.jpg",
+   "medya/2027-01/p60-07-k2-2.jpg",
+   "medya/2027-01/p60-07-k2-3.jpg",
+   "medya/2027-01/p60-07-k2-4.jpg",
+   "medya/2027-01/p60-07-k2-5.jpg",
+   "medya/2027-01/p60-07-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Fransız subaydı. Osmanlı paşası oldu. 👀\n\nFransa’da bir kont, İstanbul’da bir paşa. Aynı adam. Bonneval’in hayatından dizi çıkar mı sence?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Kesin çıkar",
+   "Çıkmaz"
+  ]
+ },
+ {
+  "id": "2027-01-10-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-10 10:00",
+  "medya": [
+   "medya/2027-01/p60-08-k1-1.jpg",
+   "medya/2027-01/p60-08-k1-2.jpg",
+   "medya/2027-01/p60-08-k1-3.jpg",
+   "medya/2027-01/p60-08-k1-4.jpg",
+   "medya/2027-01/p60-08-k1-5.jpg",
+   "medya/2027-01/p60-08-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Yeni ordunun ilk sınavı. Yıl 1921, aylardan ocak. 📌\n\nBirkaç aylık bir ordu, ilk büyük sınav ve ardından anayasa. I. İnönü’nün sonuçlarını sayabilir misin?\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-01-10-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-10 12:00",
+  "medya": [
+   "medya/2027-01/p60-08-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-10-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-10 15:00",
+  "medya": [
+   "medya/2027-01/p60-08-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "On ciltlik gezi notu yazdı. 🤔\n\nEvliya Çelebi Osmanlı ülkesini ve komşu bölgeleri dolaştı, gördüklerini on ciltlik Seyahatname’ye yazdı. Bugün yaşasa hangi şehri ilk sıraya koyardı?\n\n#tarih #kpsstarih #ags",
+  "alt": "On ciltlik gezi notu yazdı. Takipçisi yoktu, defteri vardı."
+ },
+ {
+  "id": "2027-01-10-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-10 19:00",
+  "medya": [
+   "medya/2027-01/p60-08-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-10-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-10 19:30",
+  "medya": [
+   "medya/2027-01/p60-08-k2-1.jpg",
+   "medya/2027-01/p60-08-k2-2.jpg",
+   "medya/2027-01/p60-08-k2-3.jpg",
+   "medya/2027-01/p60-08-k2-4.jpg",
+   "medya/2027-01/p60-08-k2-5.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı Viyana’yı iki kez kuşattı. 🧠\n\n1529 Kanuni, 1683 Merzifonlu. Viyana alınsaydı bugün Avrupa nasıl görünürdü sence?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-01-11-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-11 10:00",
+  "medya": [
+   "medya/2027-01/p60-09-k1-1.jpg",
+   "medya/2027-01/p60-09-k1-2.jpg",
+   "medya/2027-01/p60-09-k1-3.jpg",
+   "medya/2027-01/p60-09-k1-4.jpg",
+   "medya/2027-01/p60-09-k1-5.jpg",
+   "medya/2027-01/p60-09-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir şehir ortadan ikiye bölündü. 🔍\n\n28 yıl boyunca bir şehrin ortasında duvar. Evin bir yanda, ailen öbür yanda kalsa ne yapardın?\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-01-11-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-11 12:00",
+  "medya": [
+   "medya/2027-01/p60-09-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-11-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-11 15:00",
+  "medya": [
+   "medya/2027-01/p60-09-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Talas bir Türk-Arap savaşı değil. ⏳\n\nTalas’ta Abbasiler ile Çin orduları savaştı. Karluklar son gün Çin ordusunu arkadan vurdu. Sen de Türk-Arap savaşı sanıyor muydun?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Evet, sanıyordum",
+   "Hayır, biliyordum"
+  ],
+  "alt": "Talas bir Türk-Arap savaşı değil. Kitabı bir daha aç."
+ },
+ {
+  "id": "2027-01-11-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-11 19:00",
+  "medya": [
+   "medya/2027-01/p60-09-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-11-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-11 19:30",
+  "medya": [
+   "medya/2027-01/p60-09-k2-1.jpg",
+   "medya/2027-01/p60-09-k2-2.jpg",
+   "medya/2027-01/p60-09-k2-3.jpg",
+   "medya/2027-01/p60-09-k2-4.jpg",
+   "medya/2027-01/p60-09-k2-5.jpg",
+   "medya/2027-01/p60-09-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türkiye’de kadınlar önce nerede oy kullandı? 👀\n\n1930 belediye, 1933 köy, 1934 Meclis. Küçükten büyüğe diye düşün, bir daha karışmaz. Ailende ilk oyunu anlatan bir büyük oldu mu?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-01-12-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-12 10:00",
+  "medya": [
+   "medya/2027-01/p60-10-k1-1.jpg",
+   "medya/2027-01/p60-10-k1-2.jpg",
+   "medya/2027-01/p60-10-k1-3.jpg",
+   "medya/2027-01/p60-10-k1-4.jpg",
+   "medya/2027-01/p60-10-k1-5.jpg",
+   "medya/2027-01/p60-10-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Savaş meydanında şehit düşen ilk padişah. 📌\n\nZafer kazandı ama geri dönemedi. I. Murad şehit, oğlu Yıldırım esir. Bu baba oğulun hikâyesini biliyor muydun?\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-01-12-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-12 12:00",
+  "medya": [
+   "medya/2027-01/p60-10-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-12-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-12 15:00",
+  "medya": [
+   "medya/2027-01/p60-10-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Kriz Küba’daydı. Pazarlık Türkiye üzerineydi. 🤔\n\nSSCB füzelerini Küba’dan çekti. ABD de gizli bir pazarlıkla Türkiye’deki Jüpiter füzelerini kaldırdı. Türkiye’ye sorulmadı. Sen bu pazarlığı biliyor muydun?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Biliyordum",
+   "Şimdi öğrendim"
+  ],
+  "alt": "Kriz Küba’daydı. Pazarlık Türkiye üzerineydi. Ekim 1962."
+ },
+ {
+  "id": "2027-01-12-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-12 19:00",
+  "medya": [
+   "medya/2027-01/p60-10-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-12-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-12 19:30",
+  "medya": [
+   "medya/2027-01/p60-10-k2-1.jpg",
+   "medya/2027-01/p60-10-k2-2.jpg",
+   "medya/2027-01/p60-10-k2-3.jpg",
+   "medya/2027-01/p60-10-k2-4.jpg",
+   "medya/2027-01/p60-10-k2-5.jpg",
+   "medya/2027-01/p60-10-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bugünden sonra Türkçe konuşulacak. 🧠\n\nDivanda, mecliste, meydanda yalnız Türkçe. Bu ferman bugün çıksa en çok kim zorlanırdı? 😄\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-01-13-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-13 10:00",
+  "medya": [
+   "medya/2027-01/p60-11-k1-1.jpg",
+   "medya/2027-01/p60-11-k1-2.jpg",
+   "medya/2027-01/p60-11-k1-3.jpg",
+   "medya/2027-01/p60-11-k1-4.jpg",
+   "medya/2027-01/p60-11-k1-5.jpg",
+   "medya/2027-01/p60-11-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı’nın iki çılgın projesi. 🔍\n\nSüveyş Kanalı’nı Sokullu da düşünmüştü. İki projeden biri gerçekleşse sence hangisi tarihi daha çok değiştirirdi?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Don-Volga Kanalı",
+   "Süveyş Kanalı"
+  ]
+ },
+ {
+  "id": "2027-01-13-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-13 12:00",
+  "medya": [
+   "medya/2027-01/p60-11-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-13-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-13 15:00",
+  "medya": [
+   "medya/2027-01/p60-11-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“Gazi” unvanı Büyük Taarruz’dan sonra verilmedi. ⏳\n\nMustafa Kemal’e Gazi unvanını ve mareşalliği TBMM verdi. 1921’de, Sakarya’dan sonra. Sen hangisi sanıyordun?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Sakarya",
+   "Büyük Taarruz"
+  ],
+  "alt": "“Gazi” unvanı Büyük Taarruz’dan sonra verilmedi. Bir yıl geriye git."
+ },
+ {
+  "id": "2027-01-13-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-13 19:00",
+  "medya": [
+   "medya/2027-01/p60-11-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-13-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-13 19:30",
+  "medya": [
+   "medya/2027-01/p60-11-k2-1.jpg",
+   "medya/2027-01/p60-11-k2-2.jpg",
+   "medya/2027-01/p60-11-k2-3.jpg",
+   "medya/2027-01/p60-11-k2-4.jpg",
+   "medya/2027-01/p60-11-k2-5.jpg",
+   "medya/2027-01/p60-11-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir halk yürüdü, bir imparatorluk yıkıldı. 👀\n\n375’te başlayan yürüyüş, 476’da Batı Roma’nın sonuna uzandı. Tarihte bundan büyük bir zincirleme olay biliyor musun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-01-14-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-14 10:00",
+  "medya": [
+   "medya/2027-01/p60-12-k1-1.jpg",
+   "medya/2027-01/p60-12-k1-2.jpg",
+   "medya/2027-01/p60-12-k1-3.jpg",
+   "medya/2027-01/p60-12-k1-4.jpg",
+   "medya/2027-01/p60-12-k1-5.jpg",
+   "medya/2027-01/p60-12-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İki ülke halkları yer değiştirdi. 📌\n\nBir imza, iki kıyı, yer değiştiren aileler. Senin ailende mübadil var mı? Nereden nereye geldiklerini yaz.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-01-14-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-14 12:00",
+  "medya": [
+   "medya/2027-01/p60-12-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-14-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-14 15:00",
+  "medya": [
+   "medya/2027-01/p60-12-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Fethetti ama dinine karışmadı. 🤔\n\nİstimalet: fethedilen yerde halkın dinine, diline, geleneğine karışmamak. Amaç gönül kazanmak ve fethi kalıcı yapmaktı. Adını daha önce duymuş muydun?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Duydum",
+   "İlk kez"
+  ],
+  "alt": "Fethetti ama dinine karışmadı. Bu siyasetin adı var."
+ },
+ {
+  "id": "2027-01-14-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-14 19:00",
+  "medya": [
+   "medya/2027-01/p60-12-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-14-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-14 19:30",
+  "medya": [
+   "medya/2027-01/p60-12-k2-1.jpg",
+   "medya/2027-01/p60-12-k2-2.jpg",
+   "medya/2027-01/p60-12-k2-3.jpg",
+   "medya/2027-01/p60-12-k2-4.jpg",
+   "medya/2027-01/p60-12-k2-5.jpg",
+   "medya/2027-01/p60-12-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Boğaz’ı kapatan kale, fetihten önce geldi. 🧠\n\nKale, top, gemi. Üçü de aynı plana hizmet etti. Sence fethi asıl getiren hangisiydi?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Rumeli Hisarı",
+   "Toplar",
+   "Gemiler"
+  ]
+ },
+ {
+  "id": "2027-01-15-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-15 10:00",
+  "medya": [
+   "medya/2027-01/p60-13-k1-1.jpg",
+   "medya/2027-01/p60-13-k1-2.jpg",
+   "medya/2027-01/p60-13-k1-3.jpg",
+   "medya/2027-01/p60-13-k1-4.jpg",
+   "medya/2027-01/p60-13-k1-5.jpg",
+   "medya/2027-01/p60-13-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Kırım bir günde kaybedilmedi. 🔍\n\n1774 bağımsızlık, 1783 ilhak. Sınavın en sevdiği dokuz yıl bu. Sen de karıştırıyor muydun?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Evet",
+   "Hayır"
+  ]
+ },
+ {
+  "id": "2027-01-15-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-15 12:00",
+  "medya": [
+   "medya/2027-01/p60-13-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-15-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-15 15:00",
+  "medya": [
+   "medya/2027-01/p60-13-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Ankara, cumhuriyetten önce başkent oldu. ⏳\n\nBaşkent 13 Ekim 1923, cumhuriyet 29 Ekim 1923. Önce başkent, sonra cumhuriyet. Sıralamada buna takılan kaç kişiyiz?\n\n#tarih #kpsstarih #ags",
+  "alt": "Ankara, cumhuriyetten önce başkent oldu. 16 gün fark var."
+ },
+ {
+  "id": "2027-01-15-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-15 19:00",
+  "medya": [
+   "medya/2027-01/p60-13-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-15-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-15 19:30",
+  "medya": [
+   "medya/2027-01/p60-13-k2-1.jpg",
+   "medya/2027-01/p60-13-k2-2.jpg",
+   "medya/2027-01/p60-13-k2-3.jpg",
+   "medya/2027-01/p60-13-k2-4.jpg",
+   "medya/2027-01/p60-13-k2-5.jpg",
+   "medya/2027-01/p60-13-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bu vezir okul zinciri kurdu. 👀\n\nBir vezir düşün: hem okul kuruyor hem devlet yönetimini kitaba yazıyor. Sence hangisi daha kalıcı iz bıraktı?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Medreseler",
+   "Siyasetname"
+  ]
+ },
+ {
+  "id": "2027-01-16-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-16 10:00",
+  "medya": [
+   "medya/2027-01/p60-14-k1-1.jpg",
+   "medya/2027-01/p60-14-k1-2.jpg",
+   "medya/2027-01/p60-14-k1-3.jpg",
+   "medya/2027-01/p60-14-k1-4.jpg",
+   "medya/2027-01/p60-14-k1-5.jpg",
+   "medya/2027-01/p60-14-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı, kendi ordusunu kaldırdı. 📌\n\nBiri denedi, tahtını kaybetti. Diğeri bekledi ve başardı. Sence II. Mahmud’un farkı neydi?\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-01-16-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-16 12:00",
+  "medya": [
+   "medya/2027-01/p60-14-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-16-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-16 15:00",
+  "medya": [
+   "medya/2027-01/p60-14-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir korsan saldırısı, 25 yıllık savaş. 🤔\n\n1644’teki korsan saldırısı Venedik’le savaşı başlattı. Kandiye ancak 1669’da alındı. Bu kadar uzun süren başka bir savaş biliyor musun?\n\n#tarih #ayttarih #kpss",
+  "alt": "Bir korsan saldırısı, 25 yıllık savaş. Girit böyle alındı."
+ },
+ {
+  "id": "2027-01-16-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-16 19:00",
+  "medya": [
+   "medya/2027-01/p60-14-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-16-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-16 19:30",
+  "medya": [
+   "medya/2027-01/p60-14-k2-1.jpg",
+   "medya/2027-01/p60-14-k2-2.jpg",
+   "medya/2027-01/p60-14-k2-3.jpg",
+   "medya/2027-01/p60-14-k2-4.jpg",
+   "medya/2027-01/p60-14-k2-5.jpg",
+   "medya/2027-01/p60-14-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "10 yıllık barış imzalandı. Aynı yıl bozuldu. 🧠\n\nOn yıl için söz verildi, birkaç ay dayanmadı. Tarihte bozulan en ünlü antlaşma sence hangisi?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-01-17-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-17 10:00",
+  "medya": [
+   "medya/2027-01/p60-15-k1-1.jpg",
+   "medya/2027-01/p60-15-k1-2.jpg",
+   "medya/2027-01/p60-15-k1-3.jpg",
+   "medya/2027-01/p60-15-k1-4.jpg",
+   "medya/2027-01/p60-15-k1-5.jpg",
+   "medya/2027-01/p60-15-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Samsun’a gizlice çıkmadı. 🔍\n\n19 Mayıs 1919. Resmî görevle çıktı, bambaşka bir yol açtı. Samsunlular burada mı? (Fotoğraf: Erzurum, 5 Temmuz 1919)\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-01-17-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-17 12:00",
+  "medya": [
+   "medya/2027-01/p60-15-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-17-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-17 15:00",
+  "medya": [
+   "medya/2027-01/p60-15-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Kağan kötü yönetirse kutu giderdi. ⏳\n\nİslamiyet öncesi Türklerde yönetme yetkisi Tanrı’dan gelirdi, adı kut. Halkını iyi yönetmeyen kağanın kutu kaybettiğine inanılırdı. Bugün böyle bir kural olsa işler nasıl giderdi?\n\n#tarih #tarihsoruları #yks",
+  "alt": "Kağan kötü yönetirse kutu giderdi. Tanrı’nın verdiği yetki geri alınırdı."
+ },
+ {
+  "id": "2027-01-17-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-17 19:00",
+  "medya": [
+   "medya/2027-01/p60-15-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-17-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-17 19:30",
+  "medya": [
+   "medya/2027-01/p60-15-k2-1.jpg",
+   "medya/2027-01/p60-15-k2-2.jpg",
+   "medya/2027-01/p60-15-k2-3.jpg",
+   "medya/2027-01/p60-15-k2-4.jpg",
+   "medya/2027-01/p60-15-k2-5.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Truman mı, Marshall mı? 👀\n\nTruman iki ülkeye, Marshall Doğu bloğu dışındaki Avrupa’ya. Türkiye ikisinden de yararlandı. Kaydet, şıklarda hep yan yana duruyorlar. Hangisini daha çok karıştırıyorsun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Truman",
+   "Marshall",
+   "İkisini de"
+  ]
+ },
+ {
+  "id": "2027-01-18-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-18 10:00",
+  "medya": [
+   "medya/2027-01/p60-16-k1-1.jpg",
+   "medya/2027-01/p60-16-k1-2.jpg",
+   "medya/2027-01/p60-16-k1-3.jpg",
+   "medya/2027-01/p60-16-k1-4.jpg",
+   "medya/2027-01/p60-16-k1-5.jpg",
+   "medya/2027-01/p60-16-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bu salonda imzalanan kâğıt, ikinci savaşın tohumuydu. 📌\n\nParis Barış Konferansı bugün, 18 Ocak 1919’da açıldı. Versay o masadan çıktı. Şartlar daha hafif olsaydı ikinci savaş önlenir miydi?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Önlenirdi",
+   "Yine çıkardı"
+  ]
+ },
+ {
+  "id": "2027-01-18-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-18 12:00",
+  "medya": [
+   "medya/2027-01/p60-16-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-18-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-18 15:00",
+  "medya": [
+   "medya/2027-01/p60-16-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İlk Müslüman Türk devleti ile Mısır’daki ilk Türk devleti ayrı. 🤔\n\nKarahanlılar İslamiyeti devlet dini yapan ilk Türk devleti. Tolunoğulları Mısır’da kurulan ilk Türk-İslam devleti. Hangisinde takılıyorsun?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Karahanlılar",
+   "Tolunoğulları",
+   "İkisi de tamam"
+  ],
+  "alt": "İlk Müslüman Türk devleti ile Mısır’daki ilk Türk devleti ayrı. Şıkta yan yana dururlar."
+ },
+ {
+  "id": "2027-01-18-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-18 19:00",
+  "medya": [
+   "medya/2027-01/p60-16-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-18-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-18 19:30",
+  "medya": [
+   "medya/2027-01/p60-16-k2-1.jpg",
+   "medya/2027-01/p60-16-k2-2.jpg",
+   "medya/2027-01/p60-16-k2-3.jpg",
+   "medya/2027-01/p60-16-k2-4.jpg",
+   "medya/2027-01/p60-16-k2-5.jpg",
+   "medya/2027-01/p60-16-k2-6.jpg",
+   "medya/2027-01/p60-16-k2-7.jpg",
+   "medya/2027-01/p60-16-k2-8.jpg"
+  ],
+  "onay": true,
+  "aciklama": "3 soru. Üçünü de yapan az çıkıyor. 🧠\n\nÜçü de sınavda sorulan türden. Puanını yaz: 1, 2 ya da 3. Hangisi seni düşürdü?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-01-19-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-19 10:00",
+  "medya": [
+   "medya/2027-01/p60-17-k1-1.jpg",
+   "medya/2027-01/p60-17-k1-2.jpg",
+   "medya/2027-01/p60-17-k1-3.jpg",
+   "medya/2027-01/p60-17-k1-4.jpg",
+   "medya/2027-01/p60-17-k1-5.jpg",
+   "medya/2027-01/p60-17-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Yeni bir düzen kurdu. Tahtından oldu. 🔍\n\nOrdu kurdu, elçilik açtı, musikiyi destekledi. Sonu isyanla geldi. Sence III. Selim neyi yanlış yaptı?\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-01-19-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-19 12:00",
+  "medya": [
+   "medya/2027-01/p60-17-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-19-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-19 15:00",
+  "medya": [
+   "medya/2027-01/p60-17-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Meclis’ten 17 gün önce bir ajans kuruldu. ⏳\n\nAnadolu Ajansı 6 Nisan 1920’de, TBMM 23 Nisan’da. Kurulmasında Halide Edip ve Yunus Nadi’nin önerisi etkili oldu. Önce haber mi lazımdı, önce meclis mi?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Önce haber",
+   "Önce meclis"
+  ],
+  "alt": "Meclis’ten 17 gün önce bir ajans kuruldu. Meclis daha yoktu, haberi vardı."
+ },
+ {
+  "id": "2027-01-19-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-19 19:00",
+  "medya": [
+   "medya/2027-01/p60-17-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-19-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-19 19:30",
+  "medya": [
+   "medya/2027-01/p60-17-k2-1.jpg",
+   "medya/2027-01/p60-17-k2-2.jpg",
+   "medya/2027-01/p60-17-k2-3.jpg",
+   "medya/2027-01/p60-17-k2-4.jpg",
+   "medya/2027-01/p60-17-k2-5.jpg",
+   "medya/2027-01/p60-17-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Kudüs’ü geri alan Selçuklular değildi. 👀\n\nKimi filmden, kimi diziden, kimi kitaptan biliyor. Sen Selahaddin Eyyubi’yi ilk nereden duydun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Dizi veya film",
+   "Okul",
+   "Kitap"
+  ]
+ },
+ {
+  "id": "2027-01-20-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-20 10:00",
+  "medya": [
+   "medya/2027-01/p60-18-k1-1.jpg",
+   "medya/2027-01/p60-18-k1-2.jpg",
+   "medya/2027-01/p60-18-k1-3.jpg",
+   "medya/2027-01/p60-18-k1-4.jpg",
+   "medya/2027-01/p60-18-k1-5.jpg",
+   "medya/2027-01/p60-18-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“Türkiye Devleti” adı cumhuriyetten önce yazıldı. 📌\n\n1921 Anayasası’nın yıl dönümü bugün. Cephe açıkken, yokluk içinde. Savaşın ortasında anayasa yapmak sence neden bu kadar önemliydi?\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-01-20-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-20 12:00",
+  "medya": [
+   "medya/2027-01/p60-18-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-20-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-20 15:00",
+  "medya": [
+   "medya/2027-01/p60-18-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Eski Türklerde yılların da hayvanı vardı. 🤔\n\nOn İki Hayvanlı Türk Takvimi’nde her yıl bir hayvanın adıyla anılırdı. Sıçan, sığır, pars, tavşan… On iki yılda bir başa dönerdi. Seninki ne olurdu, doğduğun yılı yaz.\n\n#tarih #kpsstarih #ags",
+  "alt": "Eski Türklerde yılların da hayvanı vardı. Burcun değil, takvimin."
+ },
+ {
+  "id": "2027-01-20-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-20 19:00",
+  "medya": [
+   "medya/2027-01/p60-18-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-20-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-20 19:30",
+  "medya": [
+   "medya/2027-01/p60-18-k2-1.jpg",
+   "medya/2027-01/p60-18-k2-2.jpg",
+   "medya/2027-01/p60-18-k2-3.jpg",
+   "medya/2027-01/p60-18-k2-4.jpg",
+   "medya/2027-01/p60-18-k2-5.jpg",
+   "medya/2027-01/p60-18-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Fatih’in doğudaki rakibi kimdi? 🧠\n\nFatih deyince akla 1453 gelir, oysa 1473’te başka bir büyük savaş var. Uzun Hasan’ı duymuş muydun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Duydum",
+   "İlk kez duydum"
+  ]
+ },
+ {
+  "id": "2027-01-21-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-21 10:00",
+  "medya": [
+   "medya/2027-01/p60-19-k1-1.jpg",
+   "medya/2027-01/p60-19-k1-2.jpg",
+   "medya/2027-01/p60-19-k1-3.jpg",
+   "medya/2027-01/p60-19-k1-4.jpg",
+   "medya/2027-01/p60-19-k1-5.jpg",
+   "medya/2027-01/p60-19-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir ağabey, kardeşi için taşa yazdı. 🔍\n\nYaklaşık 1300 yıldır okunan bir ağabey sözü. Sen kardeşin için taşa tek cümle yazsan ne olurdu?\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-01-21-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-21 12:00",
+  "medya": [
+   "medya/2027-01/p60-19-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-21-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-21 15:00",
+  "medya": [
+   "medya/2027-01/p60-19-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türkiye’de pazar günü 1935’e kadar tatil değildi. ⏳\n\nTakvim ve saat 1926, ölçüler 1931, hafta tatili 1935. Üçü de ayrı yıllarda değişti. Hafta tatilini sen seçsen hangi gün olurdu?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Cuma",
+   "Cumartesi",
+   "Pazar",
+   "Pazartesi"
+  ],
+  "alt": "Türkiye’de pazar günü 1935’e kadar tatil değildi. Takvim ise 1926’da değişti."
+ },
+ {
+  "id": "2027-01-21-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-21 19:00",
+  "medya": [
+   "medya/2027-01/p60-19-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-21-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-21 19:30",
+  "medya": [
+   "medya/2027-01/p60-19-k2-1.jpg",
+   "medya/2027-01/p60-19-k2-2.jpg",
+   "medya/2027-01/p60-19-k2-3.jpg",
+   "medya/2027-01/p60-19-k2-4.jpg",
+   "medya/2027-01/p60-19-k2-5.jpg",
+   "medya/2027-01/p60-19-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir tren yolu İngiltere’yi korkuttu. 👀\n\nRayların ucu Bağdat’a, gölgesi Hindistan’a uzanıyordu. O trene binsen son durağa kadar gider miydin?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Son durağa kadar",
+   "İlk şehirde inerim"
+  ]
+ },
+ {
+  "id": "2027-01-22-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-22 10:00",
+  "medya": [
+   "medya/2027-01/p60-20-k1-1.jpg",
+   "medya/2027-01/p60-20-k1-2.jpg",
+   "medya/2027-01/p60-20-k1-3.jpg",
+   "medya/2027-01/p60-20-k1-4.jpg",
+   "medya/2027-01/p60-20-k1-5.jpg",
+   "medya/2027-01/p60-20-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Silahı yoktu. Yürüdü. 📌\n\nBir avuç tuz, bir uzun yürüyüş, 17 yıl sonra bağımsızlık. Şiddetsiz direniş sence her yerde işe yarar mı?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Yarar",
+   "Her yerde değil"
+  ]
+ },
+ {
+  "id": "2027-01-22-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-22 12:00",
+  "medya": [
+   "medya/2027-01/p60-20-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-22-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-22 15:00",
+  "medya": [
+   "medya/2027-01/p60-20-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osman Bey Bursa’yı kuşattı ama alamadı. 🤔\n\nBursa’nın fethi 1326, Orhan Bey dönemi. İlk başkentlerden biri oldu. Bursa’da ilk nereyi gezmek gerekir, bilen yazsın.\n\n#tarih #tarihsoruları #yks",
+  "alt": "Osman Bey Bursa’yı kuşattı ama alamadı. Fethi oğluna kaldı."
+ },
+ {
+  "id": "2027-01-22-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-22 19:00",
+  "medya": [
+   "medya/2027-01/p60-20-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-22-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-22 19:30",
+  "medya": [
+   "medya/2027-01/p60-20-k2-1.jpg",
+   "medya/2027-01/p60-20-k2-2.jpg",
+   "medya/2027-01/p60-20-k2-3.jpg",
+   "medya/2027-01/p60-20-k2-4.jpg",
+   "medya/2027-01/p60-20-k2-5.jpg",
+   "medya/2027-01/p60-20-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir imza nasıl 350 yıl sürdü? 🧠\n\n1569’da verildi, 1740’ta kalıcı oldu, 1923’te bitti. Sence kırılma anı hangisiydi?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "1569",
+   "1740"
+  ]
+ },
+ {
+  "id": "2027-01-23-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-23 10:00",
+  "medya": [
+   "medya/2027-01/p60-21-k1-1.jpg",
+   "medya/2027-01/p60-21-k1-2.jpg",
+   "medya/2027-01/p60-21-k1-3.jpg",
+   "medya/2027-01/p60-21-k1-4.jpg",
+   "medya/2027-01/p60-21-k1-5.jpg",
+   "medya/2027-01/p60-21-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Öğlen hükûmet vardı. Akşam yoktu. 🔍\n\nBabıali Baskını’nın yıl dönümü. 31 Mart meşrutiyete karşıydı, bu ise İttihatçıların iktidar hamlesi. İkisini karıştırıyor muydun?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Karıştırıyordum",
+   "Hayır"
+  ]
+ },
+ {
+  "id": "2027-01-23-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-23 12:00",
+  "medya": [
+   "medya/2027-01/p60-21-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-23-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-23 15:00",
+  "medya": [
+   "medya/2027-01/p60-21-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Edirne’yi düşmanlar kavga edince geri aldık. ⏳\n\nBalkan devletleri Makedonya’yı paylaşamadı ve birbirine girdi. Osmanlı bu fırsatla Edirne’yi geri aldı. Edirne’den buraya bakan var mı?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "alt": "Edirne’yi düşmanlar kavga edince geri aldık. 1913."
+ },
+ {
+  "id": "2027-01-23-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-23 19:00",
+  "medya": [
+   "medya/2027-01/p60-21-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-23-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-23 19:30",
+  "medya": [
+   "medya/2027-01/p60-21-k2-1.jpg",
+   "medya/2027-01/p60-21-k2-2.jpg",
+   "medya/2027-01/p60-21-k2-3.jpg",
+   "medya/2027-01/p60-21-k2-4.jpg",
+   "medya/2027-01/p60-21-k2-5.jpg",
+   "medya/2027-01/p60-21-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Padişah, kendi valisinden korktu. 👀\n\nBir vali yüzünden iki büyük devlete kapı açıldı. Sence hangisinin bedeli daha ağırdı?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Rusya’nın",
+   "İngiltere’nin"
+  ]
+ },
+ {
+  "id": "2027-01-24-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-24 10:00",
+  "medya": [
+   "medya/2027-01/p60-22-k1-1.jpg",
+   "medya/2027-01/p60-22-k1-2.jpg",
+   "medya/2027-01/p60-22-k1-3.jpg",
+   "medya/2027-01/p60-22-k1-4.jpg",
+   "medya/2027-01/p60-22-k1-5.jpg",
+   "medya/2027-01/p60-22-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "24 Ocak 1980: fiyatlar değişti, ülke değişti. 📌\n\nBugün 24 Ocak. O yılların çarşısını anlatan bir büyüğün varsa sor: ilk ithal ürün neydi? Cevabı buraya yaz.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-01-24-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-24 12:00",
+  "medya": [
+   "medya/2027-01/p60-22-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-24-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-24 15:00",
+  "medya": [
+   "medya/2027-01/p60-22-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Selçuklu’yu yıkan Haçlılar değil. 🤔\n\nTürkiye Selçukluları Kösedağ’da Moğollara yenildi. Devlet Moğol egemenliğine girdi, Anadolu beyliklere bölündü. Selçuklu dönemini seviyor musun, Osmanlı’yı mı?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Selçuklu",
+   "Osmanlı"
+  ],
+  "alt": "Selçuklu’yu yıkan Haçlılar değil. Kösedağ, 1243."
+ },
+ {
+  "id": "2027-01-24-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-24 19:00",
+  "medya": [
+   "medya/2027-01/p60-22-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-24-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-24 19:30",
+  "medya": [
+   "medya/2027-01/p60-22-k2-1.jpg",
+   "medya/2027-01/p60-22-k2-2.jpg",
+   "medya/2027-01/p60-22-k2-3.jpg",
+   "medya/2027-01/p60-22-k2-4.jpg",
+   "medya/2027-01/p60-22-k2-5.jpg",
+   "medya/2027-01/p60-22-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Napolyon’u Osmanlı’da kim durdurdu? 🧠\n\nAvrupa’yı dize getirecek adam Akka’da durdu. Karşısında Cezzar Ahmed Paşa vardı. Bu ismi biliyor muydun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Biliyordum",
+   "İlk kez duydum"
+  ]
+ },
+ {
+  "id": "2027-01-25-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-25 10:00",
+  "medya": [
+   "medya/2027-01/p60-23-k1-1.jpg",
+   "medya/2027-01/p60-23-k1-2.jpg",
+   "medya/2027-01/p60-23-k1-3.jpg",
+   "medya/2027-01/p60-23-k1-4.jpg",
+   "medya/2027-01/p60-23-k1-5.jpg",
+   "medya/2027-01/p60-23-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Alanya’yı alan sultan, denizi de istedi. 🔍\n\nAlanya deyince aklına tatil geliyorsa bir de bunu düşün: orada bir Selçuklu tersanesi var. Gören var mı?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Gördüm",
+   "Listeme ekledim"
+  ]
+ },
+ {
+  "id": "2027-01-25-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-25 12:00",
+  "medya": [
+   "medya/2027-01/p60-23-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-25-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-25 15:00",
+  "medya": [
+   "medya/2027-01/p60-23-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "SSCB 1917’de kurulmadı. ⏳\n\nBolşevikler 1917’de yönetimi aldı. SSCB 1922’de kuruldu. Çoğu testte beş yıllık bu fark soruluyor. Sen hangisini işaretlerdin?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "1917",
+   "1922"
+  ],
+  "alt": "SSCB 1917’de kurulmadı. Devrim o yıl, devlet sonra."
+ },
+ {
+  "id": "2027-01-25-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-25 19:00",
+  "medya": [
+   "medya/2027-01/p60-23-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-25-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-25 19:30",
+  "medya": [
+   "medya/2027-01/p60-23-k2-1.jpg",
+   "medya/2027-01/p60-23-k2-2.jpg",
+   "medya/2027-01/p60-23-k2-3.jpg",
+   "medya/2027-01/p60-23-k2-4.jpg",
+   "medya/2027-01/p60-23-k2-5.jpg",
+   "medya/2027-01/p60-23-k2-6.jpg",
+   "medya/2027-01/p60-23-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "22 gün 22 gece. 👀\n\nKocatepe’den İzmir’e 15 gün. Bu fotoğraf sana ne hissettiriyor? Tek kelimeyle yaz.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-01-26-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-26 10:00",
+  "medya": [
+   "medya/2027-01/p60-24-k1-1.jpg",
+   "medya/2027-01/p60-24-k1-2.jpg",
+   "medya/2027-01/p60-24-k1-3.jpg",
+   "medya/2027-01/p60-24-k1-4.jpg",
+   "medya/2027-01/p60-24-k1-5.jpg",
+   "medya/2027-01/p60-24-k1-6.jpg",
+   "medya/2027-01/p60-24-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı ilk kez bu kadar toprak verdi. 📌\n\nKarlofça’nın yıl dönümü bugün. Macaristan Avusturya’ya, Mora Venedik’e, Podolya Lehistan’a. Sen nasıl aklında tutuyorsun?\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-01-26-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-26 12:00",
+  "medya": [
+   "medya/2027-01/p60-24-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-26-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-26 15:00",
+  "medya": [
+   "medya/2027-01/p60-24-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Padişah toplantıdan çekildi. 🤔\n\nDivan-ı Hümayun’a Fatih’e kadar padişah başkanlık etti. Sonra başkanlık sadrazama geçti ama son söz hep padişahındı. Her toplantıya girmeyen patron tanıdık geldi mi? 😄\n\n#tarih #ayttarih #kpss",
+  "alt": "Padişah toplantıdan çekildi. Yerine sadrazam oturdu."
+ },
+ {
+  "id": "2027-01-26-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-26 19:00",
+  "medya": [
+   "medya/2027-01/p60-24-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-26-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-26 19:30",
+  "medya": [
+   "medya/2027-01/p60-24-k2-1.jpg",
+   "medya/2027-01/p60-24-k2-2.jpg",
+   "medya/2027-01/p60-24-k2-3.jpg",
+   "medya/2027-01/p60-24-k2-4.jpg",
+   "medya/2027-01/p60-24-k2-5.jpg",
+   "medya/2027-01/p60-24-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Hangi kanun hangi ülkeden? 🧠\n\nAile İsviçre, ceza İtalya, ticaret Almanya. Gönder bakalım, sınav arkadaşın kaçını biliyor?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-01-27-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-27 10:00",
+  "medya": [
+   "medya/2027-01/p60-25-k1-1.jpg",
+   "medya/2027-01/p60-25-k1-2.jpg",
+   "medya/2027-01/p60-25-k1-3.jpg",
+   "medya/2027-01/p60-25-k1-4.jpg",
+   "medya/2027-01/p60-25-k1-5.jpg",
+   "medya/2027-01/p60-25-k1-6.jpg",
+   "medya/2027-01/p60-25-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "40 kişi bir imparatorun sarayını bastı. 🔍\n\n40 kişiyle bir saraya. Kazanamadılar, yine de bin yılı aşkın süredir anlatılıyorlar. Tarihte yenilip unutulmayan başka kim var?\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-01-27-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-27 12:00",
+  "medya": [
+   "medya/2027-01/p60-25-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-27-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-27 15:00",
+  "medya": [
+   "medya/2027-01/p60-25-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Biri kapatıldı, biri kendini kapattı. ⏳\n\nTerakkiperver Cumhuriyet Fırkası 1925’te kapatıldı. Serbest Cumhuriyet Fırkası 1930’da kendini feshetti. Karıştırdıysan kaydet.\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Karıştırıyordum",
+   "Biliyordum"
+  ],
+  "alt": "Biri kapatıldı, biri kendini kapattı. Hangisi hangisi?"
+ },
+ {
+  "id": "2027-01-27-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-27 19:00",
+  "medya": [
+   "medya/2027-01/p60-25-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-27-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-27 19:30",
+  "medya": [
+   "medya/2027-01/p60-25-k2-1.jpg",
+   "medya/2027-01/p60-25-k2-2.jpg",
+   "medya/2027-01/p60-25-k2-3.jpg",
+   "medya/2027-01/p60-25-k2-4.jpg",
+   "medya/2027-01/p60-25-k2-5.jpg",
+   "medya/2027-01/p60-25-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Dört şehzade, tek taht, 11 yıl. 👀\n\n1402’den 1413’e kadar Osmanlı’da taht kavgası. Bu dönem dizi olsa izler miydin?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "İzlerim",
+   "İzlemem"
+  ]
+ },
+ {
+  "id": "2027-01-28-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-28 10:00",
+  "medya": [
+   "medya/2027-01/p60-26-k1-1.jpg",
+   "medya/2027-01/p60-26-k1-2.jpg",
+   "medya/2027-01/p60-26-k1-3.jpg",
+   "medya/2027-01/p60-26-k1-4.jpg",
+   "medya/2027-01/p60-26-k1-5.jpg",
+   "medya/2027-01/p60-26-k1-6.jpg",
+   "medya/2027-01/p60-26-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bu kararı alan meclis kapatıldı. 📌\n\nMisakımillî’nin yıl dönümü bugün. TBMM daha yoktu, kararı son Osmanlı Mebusan Meclisi aldı. Sen hangisi sanıyordun?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "TBMM",
+   "Mebusan Meclisi"
+  ]
+ },
+ {
+  "id": "2027-01-28-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-28 12:00",
+  "medya": [
+   "medya/2027-01/p60-26-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-28-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-28 15:00",
+  "medya": [
+   "medya/2027-01/p60-26-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Celaliler neden isyan etti? 🤔\n\nAğır vergiler, bozulan tımar düzeni ve işsiz kalan askerler. Celali İsyanları Anadolu’yu sarstı. Sence en büyük sebep hangisiydi?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Ağır vergi",
+   "Bozuk düzen",
+   "İşsizlik"
+  ],
+  "alt": "Celaliler neden isyan etti? Cevap bugün de tanıdık."
+ },
+ {
+  "id": "2027-01-28-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-28 19:00",
+  "medya": [
+   "medya/2027-01/p60-26-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-28-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-28 19:30",
+  "medya": [
+   "medya/2027-01/p60-26-k2-1.jpg",
+   "medya/2027-01/p60-26-k2-2.jpg",
+   "medya/2027-01/p60-26-k2-3.jpg",
+   "medya/2027-01/p60-26-k2-4.jpg",
+   "medya/2027-01/p60-26-k2-5.jpg",
+   "medya/2027-01/p60-26-k2-6.jpg",
+   "medya/2027-01/p60-26-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“İlk”lerin padişahı: Orhan Bey. 🧠\n\nİlk para, ilk medrese, ilk düzenli ordu, Rumeli’ye ilk geçiş. Hepsi Orhan Bey. Sınavda çıkan bir “ilk” de sen ekle.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-01-29-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-29 10:00",
+  "medya": [
+   "medya/2027-01/p60-27-k1-1.jpg",
+   "medya/2027-01/p60-27-k1-2.jpg",
+   "medya/2027-01/p60-27-k1-3.jpg",
+   "medya/2027-01/p60-27-k1-4.jpg",
+   "medya/2027-01/p60-27-k1-5.jpg"
+  ],
+  "onay": true,
+  "aciklama": "ABD savaşa Almanya yüzünden girmedi. 🔍\n\nBir baskın savaşın bütün dengesini değiştirdi. Pearl Harbor olmasaydı ABD yine de savaşa girer miydi?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Girerdi",
+   "Girmezdi"
+  ]
+ },
+ {
+  "id": "2027-01-29-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-29 12:00",
+  "medya": [
+   "medya/2027-01/p60-27-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-29-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-29 15:00",
+  "medya": [
+   "medya/2027-01/p60-27-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Notayı yazamayan müzik unutulur. ⏳\n\nHamparsum Limonciyan, Türk musikisi eserlerini yazıya geçiren bir nota sistemi geliştirdi. Sistem II. Mahmud döneminde tamamlandı. Unutulmasın dediğin bir şarkıyı yaz.\n\n#kpss #tarih #türktarihi",
+  "alt": "Notayı yazamayan müzik unutulur. Biri buna çare buldu."
+ },
+ {
+  "id": "2027-01-29-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-29 19:00",
+  "medya": [
+   "medya/2027-01/p60-27-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-29-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-29 19:30",
+  "medya": [
+   "medya/2027-01/p60-27-k2-1.jpg",
+   "medya/2027-01/p60-27-k2-2.jpg",
+   "medya/2027-01/p60-27-k2-3.jpg",
+   "medya/2027-01/p60-27-k2-4.jpg",
+   "medya/2027-01/p60-27-k2-5.jpg",
+   "medya/2027-01/p60-27-k2-6.jpg",
+   "medya/2027-01/p60-27-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "4 “ilk” Türk devleti. Hepsi farklı. 👀\n\nHun ilk, Göktürk ad, Karahanlı din, Tolun Mısır. Dört kelimede dört soru. Hangisi sana en çok soru kaybettirdi?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Hun",
+   "Göktürk",
+   "Karahanlı",
+   "Tolunoğulları"
+  ]
+ },
+ {
+  "id": "2027-01-30-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-30 10:00",
+  "medya": [
+   "medya/2027-01/p60-28-k1-1.jpg",
+   "medya/2027-01/p60-28-k1-2.jpg",
+   "medya/2027-01/p60-28-k1-3.jpg",
+   "medya/2027-01/p60-28-k1-4.jpg",
+   "medya/2027-01/p60-28-k1-5.jpg",
+   "medya/2027-01/p60-28-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Sevr imzalandı ama yürürlüğe girmedi. 📌\n\nİmza var, onay yok. Sevr bu yüzden hukuken doğmadan kaldı. Bunu biliyor muydun?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Biliyordum",
+   "Bilmiyordum"
+  ]
+ },
+ {
+  "id": "2027-01-30-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-30 12:00",
+  "medya": [
+   "medya/2027-01/p60-28-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-30-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-30 15:00",
+  "medya": [
+   "medya/2027-01/p60-28-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "30 Ocak 1923: evinin anahtarını bıraktın. 🤔\n\nTürkiye ile Yunanistan arasında nüfus mübadelesi sözleşmesi 30 Ocak 1923’te imzalandı. Ailende bu yolu gelen var mı? Hikâyesini bir cümleyle yaz.\n\n#tarih #kpsstarih #ags",
+  "alt": "30 Ocak 1923: evinin anahtarını bıraktın. Bir imza, iki kıyı."
+ },
+ {
+  "id": "2027-01-30-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-30 19:00",
+  "medya": [
+   "medya/2027-01/p60-28-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-30-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-30 19:30",
+  "medya": [
+   "medya/2027-01/p60-28-k2-1.jpg",
+   "medya/2027-01/p60-28-k2-2.jpg",
+   "medya/2027-01/p60-28-k2-3.jpg",
+   "medya/2027-01/p60-28-k2-4.jpg",
+   "medya/2027-01/p60-28-k2-5.jpg",
+   "medya/2027-01/p60-28-k2-6.jpg",
+   "medya/2027-01/p60-28-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "8 yılda iki devleti yendi. 🧠\n\nÇaldıran, Mercidabık, Ridaniye. Hepsi birkaç yıl içinde. Yavuz daha uzun yaşasaydı sence sıradaki hedef neresiydi?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-01-31-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-31 10:00",
+  "medya": [
+   "medya/2027-01/p60-29-k1-1.jpg",
+   "medya/2027-01/p60-29-k1-2.jpg",
+   "medya/2027-01/p60-29-k1-3.jpg",
+   "medya/2027-01/p60-29-k1-4.jpg",
+   "medya/2027-01/p60-29-k1-5.jpg",
+   "medya/2027-01/p60-29-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Fetvaya fetvayla cevap verdiler. 🔍\n\nKurtuluş Savaşı yalnız cephede verilmedi. Ankara Müftüsü Rifat Börekçi’nin adını daha önce duymuş muydun?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Duymuştum",
+   "İlk kez"
+  ]
+ },
+ {
+  "id": "2027-01-31-h1",
+  "tur": "hikaye",
+  "zaman": "2027-01-31 12:00",
+  "medya": [
+   "medya/2027-01/p60-29-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-31-p",
+  "tur": "gorsel",
+  "zaman": "2027-01-31 15:00",
+  "medya": [
+   "medya/2027-01/p60-29-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türk askeri Kore’ye NATO’yla gitmedi. ⏳\n\nTürkiye, Kore’ye BM kararıyla asker gönderdi. NATO üyeliği 1952’de geldi. Ailende Kore gazisi var mı?\n\n#tarih #ayttarih #kpss",
+  "alt": "Türk askeri Kore’ye NATO’yla gitmedi. NATO üyesi bile değildik."
+ },
+ {
+  "id": "2027-01-31-h2",
+  "tur": "hikaye",
+  "zaman": "2027-01-31 19:00",
+  "medya": [
+   "medya/2027-01/p60-29-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-01-31-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-01-31 19:30",
+  "medya": [
+   "medya/2027-01/p60-29-k2-1.jpg",
+   "medya/2027-01/p60-29-k2-2.jpg",
+   "medya/2027-01/p60-29-k2-3.jpg",
+   "medya/2027-01/p60-29-k2-4.jpg",
+   "medya/2027-01/p60-29-k2-5.jpg",
+   "medya/2027-01/p60-29-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Hangi kitap kimin? 👀\n\nKatip yazar, Evliya gezer, Piri yüzer. 😄 Sen hangisi olurdun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Gezen Evliya",
+   "Yazan Katip",
+   "Yüzen Piri"
+  ]
+ },
+ {
+  "id": "2027-02-01-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-01 10:00",
+  "medya": [
+   "medya/2027-02/p60-30-k1-1.jpg",
+   "medya/2027-02/p60-30-k1-2.jpg",
+   "medya/2027-02/p60-30-k1-3.jpg",
+   "medya/2027-02/p60-30-k1-4.jpg",
+   "medya/2027-02/p60-30-k1-5.jpg",
+   "medya/2027-02/p60-30-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Selçuklu’nun ilk başkenti Konya değil. 📌\n\nÇinisiyle bildiğimiz İznik, Türkiye Selçuklularının ilk başkentiydi. İznik’i gördün mü?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Gördüm",
+   "Görmedim"
+  ]
+ },
+ {
+  "id": "2027-02-01-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-01 12:00",
+  "medya": [
+   "medya/2027-02/p60-30-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-01-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-01 15:00",
+  "medya": [
+   "medya/2027-02/p60-30-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Nazilerden kaçan hocalar İstanbul’da ders verdi. 🤔\n\nDarülfünun kapatıldı, İstanbul Üniversitesi kuruldu. Nazi Almanyası’ndan ayrılmak zorunda kalan bilim insanları burada görev aldı. İÜ’lüler burada mı?\n\n#tarih #tarihsoruları #yks",
+  "alt": "Nazilerden kaçan hocalar İstanbul’da ders verdi. 1933."
+ },
+ {
+  "id": "2027-02-01-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-01 19:00",
+  "medya": [
+   "medya/2027-02/p60-30-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-01-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-01 19:30",
+  "medya": [
+   "medya/2027-02/p60-30-k2-1.jpg",
+   "medya/2027-02/p60-30-k2-2.jpg",
+   "medya/2027-02/p60-30-k2-3.jpg",
+   "medya/2027-02/p60-30-k2-4.jpg",
+   "medya/2027-02/p60-30-k2-5.jpg",
+   "medya/2027-02/p60-30-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Savaş ilan etmeden savaşa girdik. 🧠\n\nBir gizli ittifak, iki gemi, dört yıl savaş. Osmanlı tarafsız kalabilir miydi sence?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Kalabilirdi",
+   "Kalamazdı"
+  ]
+ },
+ {
+  "id": "2027-02-02-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-02 10:00",
+  "medya": [
+   "medya/2027-02/p60-31-k1-1.jpg",
+   "medya/2027-02/p60-31-k1-2.jpg",
+   "medya/2027-02/p60-31-k1-3.jpg",
+   "medya/2027-02/p60-31-k1-4.jpg",
+   "medya/2027-02/p60-31-k1-5.jpg",
+   "medya/2027-02/p60-31-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Köyden alınan çocuk sadrazam olabilirdi. 🔍\n\nBir yanda ailesinden ayrılan çocuk, öbür yanda devletin zirvesi. Sen bu sisteme nasıl bakıyorsun?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Fırsat",
+   "Ayrılık",
+   "İkisi de"
+  ]
+ },
+ {
+  "id": "2027-02-02-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-02 12:00",
+  "medya": [
+   "medya/2027-02/p60-31-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-02-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-02 15:00",
+  "medya": [
+   "medya/2027-02/p60-31-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Mustafa’nın okulu evde tartışma konusuydu. ⏳\n\nÖnce mahalle mektebine başladı, sonra Şemsi Efendi Okulu’na geçti. Ailedeki iki farklı görüş bir çocuğun yolunu çizdi. Senin okulunu kim seçti?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Annem",
+   "Babam",
+   "Ben seçtim"
+  ],
+  "alt": "Mustafa’nın okulu evde tartışma konusuydu. Mahalle mektebi mi, yeni usul okul mu?"
+ },
+ {
+  "id": "2027-02-02-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-02 19:00",
+  "medya": [
+   "medya/2027-02/p60-31-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-02-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-02 19:30",
+  "medya": [
+   "medya/2027-02/p60-31-k2-1.jpg",
+   "medya/2027-02/p60-31-k2-2.jpg",
+   "medya/2027-02/p60-31-k2-3.jpg",
+   "medya/2027-02/p60-31-k2-4.jpg",
+   "medya/2027-02/p60-31-k2-5.jpg",
+   "medya/2027-02/p60-31-k2-6.jpg",
+   "medya/2027-02/p60-31-k2-7.jpg",
+   "medya/2027-02/p60-31-k2-8.jpg"
+  ],
+  "onay": true,
+  "aciklama": "3 soru, kuruluş dönemi. 👀\n\nKuruluş dönemi kolay sanılır, üçünü birden yapan az çıkar. Puanını yaz.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-02-03-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-03 10:00",
+  "medya": [
+   "medya/2027-02/p60-32-k1-1.jpg",
+   "medya/2027-02/p60-32-k1-2.jpg",
+   "medya/2027-02/p60-32-k1-3.jpg",
+   "medya/2027-02/p60-32-k1-4.jpg",
+   "medya/2027-02/p60-32-k1-5.jpg",
+   "medya/2027-02/p60-32-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Fatih şehri aldı, ilk işlerinden biri okul oldu. 📌\n\nKale mi, okul mu, çarşı mı? Şehri yeni almış olsan ilk neyi kurardın?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Kale",
+   "Okul",
+   "Çarşı"
+  ]
+ },
+ {
+  "id": "2027-02-03-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-03 12:00",
+  "medya": [
+   "medya/2027-02/p60-32-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-03-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-03 15:00",
+  "medya": [
+   "medya/2027-02/p60-32-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Anadolu’dan önce kazanılması gereken bir savaş vardı. 🤔\n\nSelçuklular Dandanakan’da Gaznelileri yendi, devlet resmen kuruldu. Malazgirt bundan 31 yıl sonra geldi. Sen ikisini yan yana düşünmüş müydün?\n\n#kpss #tarih #türktarihi",
+  "alt": "Anadolu’dan önce kazanılması gereken bir savaş vardı. Dandanakan, 1040."
+ },
+ {
+  "id": "2027-02-03-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-03 19:00",
+  "medya": [
+   "medya/2027-02/p60-32-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-03-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-03 19:30",
+  "medya": [
+   "medya/2027-02/p60-32-k2-1.jpg",
+   "medya/2027-02/p60-32-k2-2.jpg",
+   "medya/2027-02/p60-32-k2-3.jpg",
+   "medya/2027-02/p60-32-k2-4.jpg",
+   "medya/2027-02/p60-32-k2-5.jpg",
+   "medya/2027-02/p60-32-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Almanya’yı iki yerden sıkıştırdılar. 🧠\n\nDoğuda Stalingrad, batıda Normandiya. Savaşın kaderini sence hangisi belirledi?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Stalingrad",
+   "Normandiya"
+  ]
+ },
+ {
+  "id": "2027-02-04-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-04 10:00",
+  "medya": [
+   "medya/2027-02/p60-33-k1-1.jpg",
+   "medya/2027-02/p60-33-k1-2.jpg",
+   "medya/2027-02/p60-33-k1-3.jpg",
+   "medya/2027-02/p60-33-k1-4.jpg",
+   "medya/2027-02/p60-33-k1-5.jpg",
+   "medya/2027-02/p60-33-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Savaş bitmeden dünyayı paylaştılar. 🔍\n\nYalta Konferansı 4 Şubat 1945’te başladı. Üç kişi, milyonlarca insanın sınırını konuştu. Bu fotoğrafta ilk kimi fark ettin?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Churchill",
+   "Roosevelt",
+   "Stalin"
+  ]
+ },
+ {
+  "id": "2027-02-04-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-04 12:00",
+  "medya": [
+   "medya/2027-02/p60-33-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-04-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-04 15:00",
+  "medya": [
+   "medya/2027-02/p60-33-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Malazgirt açtı. Miryokefalon kilitledi. ⏳\n\nMalazgirt Anadolu’nun kapısını açtı. 105 yıl sonra Miryokefalon, Anadolu’nun Türk yurdu olduğunu kesinleştirdi. Kaydet, tarihleri bir arada dursun.\n\n#tarih #kpsstarih #ags",
+  "alt": "Malazgirt açtı. Miryokefalon kilitledi. 1071 ve 1176."
+ },
+ {
+  "id": "2027-02-04-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-04 19:00",
+  "medya": [
+   "medya/2027-02/p60-33-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-04-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-04 19:30",
+  "medya": [
+   "medya/2027-02/p60-33-k2-1.jpg",
+   "medya/2027-02/p60-33-k2-2.jpg",
+   "medya/2027-02/p60-33-k2-3.jpg",
+   "medya/2027-02/p60-33-k2-4.jpg",
+   "medya/2027-02/p60-33-k2-5.jpg",
+   "medya/2027-02/p60-33-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Boğazlar Lozan’da bizim olmadı. 👀\n\nBoğazlar 1936’da savaşla değil, masada alındı. Sence hangisi daha zor?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Masada",
+   "Cephede"
+  ]
+ },
+ {
+  "id": "2027-02-05-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-05 10:00",
+  "medya": [
+   "medya/2027-02/p60-34-k1-1.jpg",
+   "medya/2027-02/p60-34-k1-2.jpg",
+   "medya/2027-02/p60-34-k1-3.jpg",
+   "medya/2027-02/p60-34-k1-4.jpg",
+   "medya/2027-02/p60-34-k1-5.jpg",
+   "medya/2027-02/p60-34-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Laiklik anayasaya 1928’de girmedi. 📌\n\n1928 çıkardı, 1937 ekledi. Altı ilkeyi bakmadan yazabilen var mı?\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-02-05-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-05 12:00",
+  "medya": [
+   "medya/2027-02/p60-34-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-05-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-05 15:00",
+  "medya": [
+   "medya/2027-02/p60-34-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Batıda Balkan Antantı, doğuda Sadabat. 🤔\n\nSadabat Paktı, 1937: Türkiye, İran, Irak, Afganistan. Suriye ile Mısır listede değil. Hangi pakt sana daha zor geliyor?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Balkan Antantı",
+   "Sadabat Paktı"
+  ],
+  "alt": "Batıda Balkan Antantı, doğuda Sadabat. Suriye ve Mısır yok. Tuzak orada."
+ },
+ {
+  "id": "2027-02-05-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-05 19:00",
+  "medya": [
+   "medya/2027-02/p60-34-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-05-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-05 19:30",
+  "medya": [
+   "medya/2027-02/p60-34-k2-1.jpg",
+   "medya/2027-02/p60-34-k2-2.jpg",
+   "medya/2027-02/p60-34-k2-3.jpg",
+   "medya/2027-02/p60-34-k2-4.jpg",
+   "medya/2027-02/p60-34-k2-5.jpg",
+   "medya/2027-02/p60-34-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Fiyatı dükkân değil, devlet belirlerdi. 🧠\n\nNarh, devletin koyduğu fiyat demek. Bugün tek bir ürüne narh koyma hakkın olsa neyi seçerdin?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-02-06-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-06 10:00",
+  "medya": [
+   "medya/2027-02/p60-35-k1-1.jpg",
+   "medya/2027-02/p60-35-k1-2.jpg",
+   "medya/2027-02/p60-35-k1-3.jpg",
+   "medya/2027-02/p60-35-k1-4.jpg",
+   "medya/2027-02/p60-35-k1-5.jpg",
+   "medya/2027-02/p60-35-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Moğolları kim durdurdu? 🔍\n\nHerkesin yenildiği orduyu Memlükler durdurdu. Baybars’ın adını daha önce duymuş muydun?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Duymuştum",
+   "İlk kez"
+  ]
+ },
+ {
+  "id": "2027-02-06-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-06 12:00",
+  "medya": [
+   "medya/2027-02/p60-35-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-06-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-06 15:00",
+  "medya": [
+   "medya/2027-02/p60-35-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“Milletin makûs talihini de yendiniz.” ⏳\n\nMustafa Kemal bu telgrafı II. İnönü’den sonra gönderdi. Birinciden sonra değil. Bu sözü ilk kim öğretti sana?\n\n#tarih #tarihsoruları #yks",
+  "alt": "“Milletin makûs talihini de yendiniz.” Hangi savaştan sonra?"
+ },
+ {
+  "id": "2027-02-06-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-06 19:00",
+  "medya": [
+   "medya/2027-02/p60-35-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-06-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-06 19:30",
+  "medya": [
+   "medya/2027-02/p60-35-k2-1.jpg",
+   "medya/2027-02/p60-35-k2-2.jpg",
+   "medya/2027-02/p60-35-k2-3.jpg",
+   "medya/2027-02/p60-35-k2-4.jpg",
+   "medya/2027-02/p60-35-k2-5.jpg",
+   "medya/2027-02/p60-35-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Musul’u 25 yıllık bir pay karşılığında bıraktık. 👀\n\nMusul Lozan’da değil, 1926’da çözüldü. Sence başka bir çıkış var mıydı?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Vardı",
+   "Yoktu"
+  ]
+ },
+ {
+  "id": "2027-02-07-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-07 10:00",
+  "medya": [
+   "medya/2027-02/p60-36-k1-1.jpg",
+   "medya/2027-02/p60-36-k1-2.jpg",
+   "medya/2027-02/p60-36-k1-3.jpg",
+   "medya/2027-02/p60-36-k1-4.jpg",
+   "medya/2027-02/p60-36-k1-5.jpg",
+   "medya/2027-02/p60-36-k1-6.jpg",
+   "medya/2027-02/p60-36-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir kâğıt okundu, padişah kendini bağladı. 📌\n\nCan, mal, namus güvenliği ve gelire göre vergi. 1839 için sence en cesur madde hangisiydi?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Can ve mal güvenliği",
+   "Adil vergi",
+   "Düzenli askerlik"
+  ]
+ },
+ {
+  "id": "2027-02-07-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-07 12:00",
+  "medya": [
+   "medya/2027-02/p60-36-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-07-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-07 15:00",
+  "medya": [
+   "medya/2027-02/p60-36-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türkiye’nin ilk uydusu yörüngeye varamadı. 🤔\n\nTürksat 1A fırlatma sırasında kaybedildi. Hizmete giren ilk uydu aynı yıl 1B oldu. Yani “ilk uydu” sorusunda 1A tuzak. Sen hangisini derdin?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "1A",
+   "1B"
+  ],
+  "alt": "Türkiye’nin ilk uydusu yörüngeye varamadı. 1994."
+ },
+ {
+  "id": "2027-02-07-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-07 19:00",
+  "medya": [
+   "medya/2027-02/p60-36-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-07-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-07 19:30",
+  "medya": [
+   "medya/2027-02/p60-36-k2-1.jpg",
+   "medya/2027-02/p60-36-k2-2.jpg",
+   "medya/2027-02/p60-36-k2-3.jpg",
+   "medya/2027-02/p60-36-k2-4.jpg",
+   "medya/2027-02/p60-36-k2-5.jpg",
+   "medya/2027-02/p60-36-k2-6.jpg",
+   "medya/2027-02/p60-36-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir yılda Rumeli’nin çoğu gitti. 🧠\n\nEdirne birincide gitti, ikincide geldi. Ailende Balkanlar’dan gelen var mı? Hangi şehirden?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-02-08-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-08 10:00",
+  "medya": [
+   "medya/2027-02/p60-37-k1-1.jpg",
+   "medya/2027-02/p60-37-k1-2.jpg",
+   "medya/2027-02/p60-37-k1-3.jpg",
+   "medya/2027-02/p60-37-k1-4.jpg",
+   "medya/2027-02/p60-37-k1-5.jpg",
+   "medya/2027-02/p60-37-k1-6.jpg",
+   "medya/2027-02/p60-37-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Atatürk’ün kaç kitabını sayabilirsin? 🔍\n\nNutuk’u herkes biliyor, gerisi zor. Sen kaçını biliyordun? Sayıyı yaz.\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ {
+  "id": "2027-02-08-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-08 12:00",
+  "medya": [
+   "medya/2027-02/p60-37-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-08-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-08 15:00",
+  "medya": [
+   "medya/2027-02/p60-37-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İlk isyan eden Sırplar, ilk kazanan Yunanlar. ⏳\n\nOsmanlı’ya karşı ilk ayaklanan Balkan milleti Sırplar (1804). Bağımsızlığını ilk kazanan Yunanistan (1830). Kaydet, şıkta ikisi de var.\n\n#kpss #tarih #türktarihi",
+  "alt": "İlk isyan eden Sırplar, ilk kazanan Yunanlar. İkisi ayrı soru."
+ },
+ {
+  "id": "2027-02-08-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-08 19:00",
+  "medya": [
+   "medya/2027-02/p60-37-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-08-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-08 19:30",
+  "medya": [
+   "medya/2027-02/p60-37-k2-1.jpg",
+   "medya/2027-02/p60-37-k2-2.jpg",
+   "medya/2027-02/p60-37-k2-3.jpg",
+   "medya/2027-02/p60-37-k2-4.jpg",
+   "medya/2027-02/p60-37-k2-5.jpg",
+   "medya/2027-02/p60-37-k2-6.jpg",
+   "medya/2027-02/p60-37-k2-7.jpg",
+   "medya/2027-02/p60-37-k2-8.jpg"
+  ],
+  "onay": true,
+  "aciklama": "3 soru, Türk-İslam dönemi. 👀\n\nÜçte üç yapan kendini tebrik etsin. Hangisi seni düşürdü?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-02-09-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-09 10:00",
+  "medya": [
+   "medya/2027-02/p60-38-k1-1.jpg",
+   "medya/2027-02/p60-38-k1-2.jpg",
+   "medya/2027-02/p60-38-k1-3.jpg",
+   "medya/2027-02/p60-38-k1-4.jpg",
+   "medya/2027-02/p60-38-k1-5.jpg",
+   "medya/2027-02/p60-38-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "4 ülke imzaladı, biri yan çizdi. 📌\n\nBalkan Antantı’nın yıl dönümü. Dört ülkeyi bakmadan sayabilir misin? Yaz, kontrol edelim.\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-02-09-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-09 12:00",
+  "medya": [
+   "medya/2027-02/p60-38-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-09-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-09 15:00",
+  "medya": [
+   "medya/2027-02/p60-38-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bu sırrı Bolşevikler ortaya döktü. 🤔\n\nİtilaf devletleri Osmanlı topraklarını gizlice paylaşmıştı. En bilineni Sykes-Picot. Devrimden sonra Bolşevikler bu antlaşmaları açıkladı. Sence neden açıkladılar?\n\n#tarih #kpsstarih #ags",
+  "alt": "Bu sırrı Bolşevikler ortaya döktü. 1917."
+ },
+ {
+  "id": "2027-02-09-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-09 19:00",
+  "medya": [
+   "medya/2027-02/p60-38-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-09-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-09 19:30",
+  "medya": [
+   "medya/2027-02/p60-38-k2-1.jpg",
+   "medya/2027-02/p60-38-k2-2.jpg",
+   "medya/2027-02/p60-38-k2-3.jpg",
+   "medya/2027-02/p60-38-k2-4.jpg",
+   "medya/2027-02/p60-38-k2-5.jpg",
+   "medya/2027-02/p60-38-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "1639’da çizilen sınır bugün hâlâ duruyor. 🧠\n\nPadişahlar, devletler değişti, sınır neredeyse aynı kaldı. Sınıra yakın yaşayan var mı burada?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-02-10-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-10 10:00",
+  "medya": [
+   "medya/2027-02/p60-39-k1-1.jpg",
+   "medya/2027-02/p60-39-k1-2.jpg",
+   "medya/2027-02/p60-39-k1-3.jpg",
+   "medya/2027-02/p60-39-k1-4.jpg",
+   "medya/2027-02/p60-39-k1-5.jpg",
+   "medya/2027-02/p60-39-k1-6.jpg",
+   "medya/2027-02/p60-39-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir bilgin, bir isyan, bir idam. 🔍\n\nŞeyh Bedreddin adı şiirlere, romanlara girdi. Sen ilk nereden duydun: ders mi, edebiyat mı?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Ders",
+   "Edebiyat",
+   "İlk kez burada"
+  ]
+ },
+ {
+  "id": "2027-02-10-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-10 12:00",
+  "medya": [
+   "medya/2027-02/p60-39-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-10-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-10 15:00",
+  "medya": [
+   "medya/2027-02/p60-39-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Şapkayı ilk Kastamonu’da tanıttı. ⏳\n\nAtatürk şapkayı halka ilk kez Kastamonu gezisinde tanıttı. Kanun 25 Kasım 1925’te çıktı. Kastamonulular, şehrinizde bu günün izi var mı? (Fotoğraf: 1937)\n\n#tarih #ayttarih #kpss",
+  "alt": "Şapkayı ilk Kastamonu’da tanıttı. Ankara’da değil."
+ },
+ {
+  "id": "2027-02-10-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-10 19:00",
+  "medya": [
+   "medya/2027-02/p60-39-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-10-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-10 19:30",
+  "medya": [
+   "medya/2027-02/p60-39-k2-1.jpg",
+   "medya/2027-02/p60-39-k2-2.jpg",
+   "medya/2027-02/p60-39-k2-3.jpg",
+   "medya/2027-02/p60-39-k2-4.jpg",
+   "medya/2027-02/p60-39-k2-5.jpg",
+   "medya/2027-02/p60-39-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir mektup yönümüzü değiştirdi. 👀\n\nJohnson Mektubu 1964, harekât 1974. Sıralama sorusunda on yıl fark var. Mektubun içeriğini biliyor muydun?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Biliyordum",
+   "Bilmiyordum"
+  ]
+ },
+ {
+  "id": "2027-02-11-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-11 10:00",
+  "medya": [
+   "medya/2027-02/p60-40-k1-1.jpg",
+   "medya/2027-02/p60-40-k1-2.jpg",
+   "medya/2027-02/p60-40-k1-3.jpg",
+   "medya/2027-02/p60-40-k1-4.jpg",
+   "medya/2027-02/p60-40-k1-5.jpg",
+   "medya/2027-02/p60-40-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Avrupa ordusu geldi, Yıldırım çarptı. 📌\n\n1396’da zirve, 1402’de esaret. Aynı padişah. Sence Yıldırım nerede hata yaptı?\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-02-11-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-11 12:00",
+  "medya": [
+   "medya/2027-02/p60-40-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-11-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-11 15:00",
+  "medya": [
+   "medya/2027-02/p60-40-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "1946’da oy açık, sayım gizliydi. 🤔\n\n1950’de tersine döndü: gizli oy, açık sayım. İktidar da o seçimde değişti. Ailende 1950 seçimini anlatan oldu mu?\n\n#tarih #tarihsoruları #yks",
+  "alt": "1946’da oy açık, sayım gizliydi. Yanlış okumadın."
+ },
+ {
+  "id": "2027-02-11-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-11 19:00",
+  "medya": [
+   "medya/2027-02/p60-40-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-11-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-11 19:30",
+  "medya": [
+   "medya/2027-02/p60-40-k2-1.jpg",
+   "medya/2027-02/p60-40-k2-2.jpg",
+   "medya/2027-02/p60-40-k2-3.jpg",
+   "medya/2027-02/p60-40-k2-4.jpg",
+   "medya/2027-02/p60-40-k2-5.jpg",
+   "medya/2027-02/p60-40-k2-6.jpg",
+   "medya/2027-02/p60-40-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Savaşsız alınan son toprak. 🧠\n\n1921, 1936, 1938, 1939. Dört tarih, tek şehir. Hatay deyince aklına ilk ne geliyor?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-02-12-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-12 10:00",
+  "medya": [
+   "medya/2027-02/p60-41-k1-1.jpg",
+   "medya/2027-02/p60-41-k1-2.jpg",
+   "medya/2027-02/p60-41-k1-3.jpg",
+   "medya/2027-02/p60-41-k1-4.jpg",
+   "medya/2027-02/p60-41-k1-5.jpg",
+   "medya/2027-02/p60-41-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Toprak gitmedi, üstünlük gitti. 🔍\n\nBirinde eşitlik, diğerinde toprak verildi. Bir devlet için sence hangisi daha ağır?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Üstünlüğü kaybetmek",
+   "Toprak kaybetmek"
+  ]
+ },
+ {
+  "id": "2027-02-12-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-12 12:00",
+  "medya": [
+   "medya/2027-02/p60-41-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-12-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-12 15:00",
+  "medya": [
+   "medya/2027-02/p60-41-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Öğrenciler yürüdü, Fransa durdu. ⏳\n\nÖğrenci eylemlerine işçiler katıldı, ülke sarsıldı. Dalga başka ülkelere de yayıldı. Bugün gençler en çok ne için yürürdü sence?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "alt": "Öğrenciler yürüdü, Fransa durdu. Mayıs 1968."
+ },
+ {
+  "id": "2027-02-12-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-12 19:00",
+  "medya": [
+   "medya/2027-02/p60-41-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-12-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-12 19:30",
+  "medya": [
+   "medya/2027-02/p60-41-k2-1.jpg",
+   "medya/2027-02/p60-41-k2-2.jpg",
+   "medya/2027-02/p60-41-k2-3.jpg",
+   "medya/2027-02/p60-41-k2-4.jpg",
+   "medya/2027-02/p60-41-k2-5.jpg",
+   "medya/2027-02/p60-41-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "1920’de Meclis kaç cephede savaştı? 👀\n\nBir yanda işgal, bir yanda isyan, bir yanda eski silah arkadaşları. Sence Meclis’i en çok hangisi zorladı?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "İstanbul’un ordusu",
+   "İsyanlar",
+   "Çerkez Ethem"
+  ]
+ },
+ {
+  "id": "2027-02-13-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-13 10:00",
+  "medya": [
+   "medya/2027-02/p60-42-k1-1.jpg",
+   "medya/2027-02/p60-42-k1-2.jpg",
+   "medya/2027-02/p60-42-k1-3.jpg",
+   "medya/2027-02/p60-42-k1-4.jpg",
+   "medya/2027-02/p60-42-k1-5.jpg",
+   "medya/2027-02/p60-42-k1-6.jpg",
+   "medya/2027-02/p60-42-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Özgürlük geldi, aynı yıl toprak gitti. 📌\n\nBosna, Bulgaristan, Girit. Üçü de 1908. “BBG” diye kodla, bir daha unutma. Senin kodun ne olurdu?\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-02-13-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-13 12:00",
+  "medya": [
+   "medya/2027-02/p60-42-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-13-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-13 15:00",
+  "medya": [
+   "medya/2027-02/p60-42-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Kanuni’ye “Kanuni” denmesinde onun da payı var. 🤔\n\nEbussuud Efendi fetvalarıyla örfi hukukla şer’i hukuku uyumlu hâle getirmeye çalıştı. Sadrazam sanılır, şeyhülislamdır. Sen hangisi sanıyordun?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Sadrazam",
+   "Şeyhülislam"
+  ],
+  "alt": "Kanuni’ye “Kanuni” denmesinde onun da payı var. Padişah değil, şeyhülislam."
+ },
+ {
+  "id": "2027-02-13-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-13 19:00",
+  "medya": [
+   "medya/2027-02/p60-42-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-13-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-13 19:30",
+  "medya": [
+   "medya/2027-02/p60-42-k2-1.jpg",
+   "medya/2027-02/p60-42-k2-2.jpg",
+   "medya/2027-02/p60-42-k2-3.jpg",
+   "medya/2027-02/p60-42-k2-4.jpg",
+   "medya/2027-02/p60-42-k2-5.jpg",
+   "medya/2027-02/p60-42-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "IMF, Dünya Bankası, DTÖ. Hangisi ne iş yapar? 🧠\n\nIMF para, DTÖ ticaret, BM San Francisco. Üç kelimelik özet. Kaydet, güncel tarihte lazım olacak.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "IMF",
+   "DTÖ",
+   "Hepsi karışıyordu"
+  ]
+ },
+ {
+  "id": "2027-02-14-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-14 10:00",
+  "medya": [
+   "medya/2027-02/p60-43-k1-1.jpg",
+   "medya/2027-02/p60-43-k1-2.jpg",
+   "medya/2027-02/p60-43-k1-3.jpg",
+   "medya/2027-02/p60-43-k1-4.jpg",
+   "medya/2027-02/p60-43-k1-5.jpg",
+   "medya/2027-02/p60-43-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Aynı yüzyıl. Biri Farsça, biri Türkçe yazdı. 🔍\n\nBugün 14 Şubat. Sevgiyi iki dilde anlatan iki isim. Sen hangisini okuyorsun?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Mevlâna",
+   "Yunus Emre"
+  ]
+ },
+ {
+  "id": "2027-02-14-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-14 12:00",
+  "medya": [
+   "medya/2027-02/p60-43-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-14-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-14 15:00",
+  "medya": [
+   "medya/2027-02/p60-43-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Savaşı yasakladılar. 11 yıl sürdü. ⏳\n\nBriand-Kellogg Paktı savaşı reddetti, Türkiye de katıldı. Ama yaptırımı yoktu. 1939’da dünya yine savaştaydı. Cezası olmayan kural işe yarar mı?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Yarar",
+   "Yaramaz"
+  ],
+  "alt": "Savaşı yasakladılar. 11 yıl sürdü. 1928."
+ },
+ {
+  "id": "2027-02-14-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-14 19:00",
+  "medya": [
+   "medya/2027-02/p60-43-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-14-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-14 19:30",
+  "medya": [
+   "medya/2027-02/p60-43-k2-1.jpg",
+   "medya/2027-02/p60-43-k2-2.jpg",
+   "medya/2027-02/p60-43-k2-3.jpg",
+   "medya/2027-02/p60-43-k2-4.jpg",
+   "medya/2027-02/p60-43-k2-5.jpg",
+   "medya/2027-02/p60-43-k2-6.jpg",
+   "medya/2027-02/p60-43-k2-7.jpg",
+   "medya/2027-02/p60-43-k2-8.jpg"
+  ],
+  "onay": true,
+  "aciklama": "3 soru, XVII. yüzyıl. 👀\n\nXVII. yüzyıl hep “sonra çalışırım” denen dönem. Puanını yaz, kaçta kaç?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-02-15-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-15 10:00",
+  "medya": [
+   "medya/2027-02/p60-44-k1-1.jpg",
+   "medya/2027-02/p60-44-k1-2.jpg",
+   "medya/2027-02/p60-44-k1-3.jpg",
+   "medya/2027-02/p60-44-k1-4.jpg",
+   "medya/2027-02/p60-44-k1-5.jpg",
+   "medya/2027-02/p60-44-k1-6.jpg",
+   "medya/2027-02/p60-44-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "1911–1922: 11 yıl hiç durmadı. 📌\n\nOn bir yıl cephe gördükten sonra söylenen söz: Yurtta sulh, cihanda sulh. Sence bu sözü en iyi kim anlar?\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-02-15-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-15 12:00",
+  "medya": [
+   "medya/2027-02/p60-44-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-15-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-15 15:00",
+  "medya": [
+   "medya/2027-02/p60-44-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Camiyle hastane aynı çatı altında. 🤔\n\nDivriği Ulu Camii ve Darüşşifası Mengücekliler döneminde yapıldı, UNESCO listesinde. Gördün mü?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Gördüm",
+   "Listemde",
+   "İlk kez duydum"
+  ],
+  "alt": "Camiyle hastane aynı çatı altında. 1228, Divriği."
+ },
+ {
+  "id": "2027-02-15-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-15 19:00",
+  "medya": [
+   "medya/2027-02/p60-44-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-15-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-15 19:30",
+  "medya": [
+   "medya/2027-02/p60-44-k2-1.jpg",
+   "medya/2027-02/p60-44-k2-2.jpg",
+   "medya/2027-02/p60-44-k2-3.jpg",
+   "medya/2027-02/p60-44-k2-4.jpg",
+   "medya/2027-02/p60-44-k2-5.jpg",
+   "medya/2027-02/p60-44-k2-6.jpg",
+   "medya/2027-02/p60-44-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı vergiyi satıyordu. 🧠\n\nYarının gelirini bugünden satmak. Sana tanıdık geldi mi? Bugün neye benzetirsin?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-02-16-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-16 10:00",
+  "medya": [
+   "medya/2027-02/p60-45-k1-1.jpg",
+   "medya/2027-02/p60-45-k1-2.jpg",
+   "medya/2027-02/p60-45-k1-3.jpg",
+   "medya/2027-02/p60-45-k1-4.jpg",
+   "medya/2027-02/p60-45-k1-5.jpg",
+   "medya/2027-02/p60-45-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türkiye savaş ilan etti ama tek kurşun atmadı. 🔍\n\nİki tarafla da antlaşma, sonunda masada bir sandalye. Denge politikası sence doğru muydu?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Doğruydu",
+   "Yanlıştı"
+  ]
+ },
+ {
+  "id": "2027-02-16-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-16 12:00",
+  "medya": [
+   "medya/2027-02/p60-45-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-16-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-16 15:00",
+  "medya": [
+   "medya/2027-02/p60-45-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Borsa çöktü, dünya fakirleşti. ⏳\n\n1929 Buhranı New York’ta başladı, bütün dünyaya yayıldı. Türkiye ardından devletçiliğe yöneldi. Kriz deyince senin aklına hangi yıl geliyor?\n\n#tarih #tarihsoruları #yks",
+  "alt": "Borsa çöktü, dünya fakirleşti. New York, 1929."
+ },
+ {
+  "id": "2027-02-16-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-16 19:00",
+  "medya": [
+   "medya/2027-02/p60-45-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-16-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-16 19:30",
+  "medya": [
+   "medya/2027-02/p60-45-k2-1.jpg",
+   "medya/2027-02/p60-45-k2-2.jpg",
+   "medya/2027-02/p60-45-k2-3.jpg",
+   "medya/2027-02/p60-45-k2-4.jpg",
+   "medya/2027-02/p60-45-k2-5.jpg",
+   "medya/2027-02/p60-45-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Doğu sınırı üç imzayla çizildi. 👀\n\nGümrü, Moskova, Kars. Kesinleştiren sonuncusu. Karslılar burada mı?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-02-17-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-17 10:00",
+  "medya": [
+   "medya/2027-02/p60-46-k1-1.jpg",
+   "medya/2027-02/p60-46-k1-2.jpg",
+   "medya/2027-02/p60-46-k1-3.jpg",
+   "medya/2027-02/p60-46-k1-4.jpg",
+   "medya/2027-02/p60-46-k1-5.jpg",
+   "medya/2027-02/p60-46-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Cumhuriyetten önce ekonomi konuşuldu. 📌\n\nİzmir İktisat Kongresi’nin yıl dönümü. Bugün yeniden toplansa sen hangi sırada otururdun?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Çiftçi",
+   "Tüccar",
+   "Sanayici",
+   "İşçi"
+  ]
+ },
+ {
+  "id": "2027-02-17-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-17 12:00",
+  "medya": [
+   "medya/2027-02/p60-46-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-17-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-17 15:00",
+  "medya": [
+   "medya/2027-02/p60-46-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Resmî nikâh 1926’da geldi. 🤔\n\nTürk Medeni Kanunu 17 Şubat 1926’da kabul edildi. Kadın-erkek eşitliği, tek eşlilik, resmî nikâh. Örnek alınan ülke hangisiydi, bilen yazsın.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "İsviçre",
+   "İtalya",
+   "Almanya"
+  ],
+  "alt": "Resmî nikâh 1926’da geldi. Tek eşlilik de."
+ },
+ {
+  "id": "2027-02-17-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-17 19:00",
+  "medya": [
+   "medya/2027-02/p60-46-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-17-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-17 19:30",
+  "medya": [
+   "medya/2027-02/p60-46-k2-1.jpg",
+   "medya/2027-02/p60-46-k2-2.jpg",
+   "medya/2027-02/p60-46-k2-3.jpg",
+   "medya/2027-02/p60-46-k2-4.jpg",
+   "medya/2027-02/p60-46-k2-5.jpg",
+   "medya/2027-02/p60-46-k2-6.jpg",
+   "medya/2027-02/p60-46-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Kınadılar. Çekip gitti. 🧠\n\nKınama yetmeyince ne olur? 1930’ların cevabı ortada. Sence bugünkü uluslararası örgütler daha mı güçlü?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Daha güçlü",
+   "Aynı",
+   "Daha zayıf"
+  ]
+ },
+ {
+  "id": "2027-02-18-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-18 10:00",
+  "medya": [
+   "medya/2027-02/p60-47-k1-1.jpg",
+   "medya/2027-02/p60-47-k1-2.jpg",
+   "medya/2027-02/p60-47-k1-3.jpg",
+   "medya/2027-02/p60-47-k1-4.jpg",
+   "medya/2027-02/p60-47-k1-5.jpg",
+   "medya/2027-02/p60-47-k1-6.jpg",
+   "medya/2027-02/p60-47-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "NATO’yu kuranlar arasında yoktuk. 🔍\n\nNATO üyeliğinin yıl dönümü. 1949 kuruluş, 1952 Türkiye, 1955 Varşova. Kaydet, bu üçlü hep yan yana sorulur.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-02-18-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-18 12:00",
+  "medya": [
+   "medya/2027-02/p60-47-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-18-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-18 15:00",
+  "medya": [
+   "medya/2027-02/p60-47-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Savaş sürerken ferman ilan edildi. ⏳\n\nKırım Savaşı bitmek üzereydi, Islahat Fermanı o günlerde ilan edildi. Savaşı bitiren antlaşma Paris, Berlin değil. Tanzimat ile Islahat’ı ayırabiliyor musun?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Ayırıyorum",
+   "Karışıyor"
+  ],
+  "alt": "Savaş sürerken ferman ilan edildi. 18 Şubat 1856."
+ },
+ {
+  "id": "2027-02-18-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-18 19:00",
+  "medya": [
+   "medya/2027-02/p60-47-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-18-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-18 19:30",
+  "medya": [
+   "medya/2027-02/p60-47-k2-1.jpg",
+   "medya/2027-02/p60-47-k2-2.jpg",
+   "medya/2027-02/p60-47-k2-3.jpg",
+   "medya/2027-02/p60-47-k2-4.jpg",
+   "medya/2027-02/p60-47-k2-5.jpg",
+   "medya/2027-02/p60-47-k2-6.jpg",
+   "medya/2027-02/p60-47-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Yeniçeri: doğdu, büyüdü, kaldırıldı. 👀\n\nYaklaşık 450 yıllık bir hikâye beş karede. Yeniçerilerin hangi dönemi sana daha ilginç geliyor?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Zirve",
+   "Çöküş"
+  ]
+ },
+ {
+  "id": "2027-02-19-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-19 10:00",
+  "medya": [
+   "medya/2027-02/p60-48-k1-1.jpg",
+   "medya/2027-02/p60-48-k1-2.jpg",
+   "medya/2027-02/p60-48-k1-3.jpg",
+   "medya/2027-02/p60-48-k1-4.jpg",
+   "medya/2027-02/p60-48-k1-5.jpg",
+   "medya/2027-02/p60-48-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Düşmandan önce kış geldi. 📌\n\nSaygıyla anıyoruz. Bu topraklarda yürüyüşe katılan ya da ailesinden bir hikâye taşıyan varsa yazsın.\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-02-19-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-19 12:00",
+  "medya": [
+   "medya/2027-02/p60-48-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-19-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-19 15:00",
+  "medya": [
+   "medya/2027-02/p60-48-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı tımarı Selçuklu’dan miras. 🤔\n\nİktada da tımarda da toprak devletin, vergi geliri görevlinin. Devlet para harcamadan ordu besliyor. Sence en büyük riski neydi?\n\n#tarih #kpsstarih #ags",
+  "alt": "Osmanlı tımarı Selçuklu’dan miras. Eski adı ikta."
+ },
+ {
+  "id": "2027-02-19-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-19 19:00",
+  "medya": [
+   "medya/2027-02/p60-48-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-19-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-19 19:30",
+  "medya": [
+   "medya/2027-02/p60-48-k2-1.jpg",
+   "medya/2027-02/p60-48-k2-2.jpg",
+   "medya/2027-02/p60-48-k2-3.jpg",
+   "medya/2027-02/p60-48-k2-4.jpg",
+   "medya/2027-02/p60-48-k2-5.jpg",
+   "medya/2027-02/p60-48-k2-6.jpg",
+   "medya/2027-02/p60-48-k2-7.jpg",
+   "medya/2027-02/p60-48-k2-8.jpg"
+  ],
+  "onay": true,
+  "aciklama": "3 soru: Atatürk’ün hayatı. 🧠\n\n“Ben hepsini bilirim” diyenler için. Puanını yaz, dürüst ol.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-02-20-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-20 10:00",
+  "medya": [
+   "medya/2027-02/p60-49-k1-1.jpg",
+   "medya/2027-02/p60-49-k1-2.jpg",
+   "medya/2027-02/p60-49-k1-3.jpg",
+   "medya/2027-02/p60-49-k1-4.jpg",
+   "medya/2027-02/p60-49-k1-5.jpg",
+   "medya/2027-02/p60-49-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Şair ona bir destan sundu. 🔍\n\nKimi kılıcıyla, kimi şiirle hatırlanır. Senin hayatına destan yazılsa adı ne olurdu?\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-02-20-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-20 12:00",
+  "medya": [
+   "medya/2027-02/p60-49-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-20-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-20 15:00",
+  "medya": [
+   "medya/2027-02/p60-49-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı meclisinin bir kanadını halk seçmedi. ⏳\n\nMebusan seçimle gelir, Ayan’ı padişah atardı. İki kanat, iki ayrı kapı. Meclis-i Ayan’ı duymuş muydun?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Duymuştum",
+   "Duymamıştım"
+  ],
+  "alt": "Osmanlı meclisinin bir kanadını halk seçmedi. 1908."
+ },
+ {
+  "id": "2027-02-20-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-20 19:00",
+  "medya": [
+   "medya/2027-02/p60-49-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-20-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-20 19:30",
+  "medya": [
+   "medya/2027-02/p60-49-k2-1.jpg",
+   "medya/2027-02/p60-49-k2-2.jpg",
+   "medya/2027-02/p60-49-k2-3.jpg",
+   "medya/2027-02/p60-49-k2-4.jpg",
+   "medya/2027-02/p60-49-k2-5.jpg",
+   "medya/2027-02/p60-49-k2-6.jpg",
+   "medya/2027-02/p60-49-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türkiye’nin girdiği üç pakt. 👀\n\n1934 batı, 1937 doğu, 1955 Soğuk Savaş. Kaydet, gece tekrarında lazım olur. En zoru hangisi?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Balkan Antantı",
+   "Sadabat",
+   "Bağdat Paktı"
+  ]
+ },
+ {
+  "id": "2027-02-21-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-21 10:00",
+  "medya": [
+   "medya/2027-02/p60-50-k1-1.jpg",
+   "medya/2027-02/p60-50-k1-2.jpg",
+   "medya/2027-02/p60-50-k1-3.jpg",
+   "medya/2027-02/p60-50-k1-4.jpg",
+   "medya/2027-02/p60-50-k1-5.jpg",
+   "medya/2027-02/p60-50-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İki heyet gitti, tek ses çıktı. 📌\n\nSonuç çıkmayan bir konferans bile kazanç olabilir. TBMM ilk kez böyle bir masada sesini duyurdu. Sence gitmek doğru muydu? (Fotoğraf: Bekir Sami Bey, Mustafa Kemal ve Rauf Bey, 1919)\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Doğruydu",
+   "Gitmemeliydi"
+  ]
+ },
+ {
+  "id": "2027-02-21-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-21 12:00",
+  "medya": [
+   "medya/2027-02/p60-50-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-21-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-21 15:00",
+  "medya": [
+   "medya/2027-02/p60-50-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Belgrad bir gitti, bir geldi. 🤔\n\n1718 Pasarofça’da kaybedildi, 1739’da Belgrad Antlaşması’yla geri alındı. Arabulucu Fransa’ydı, karşılığını da aldı. Karşılığı neydi, bilen var mı?\n\n#tarih #tarihsoruları #yks",
+  "alt": "Belgrad bir gitti, bir geldi. 21 yıl arayla."
+ },
+ {
+  "id": "2027-02-21-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-21 19:00",
+  "medya": [
+   "medya/2027-02/p60-50-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-21-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-21 19:30",
+  "medya": [
+   "medya/2027-02/p60-50-k2-1.jpg",
+   "medya/2027-02/p60-50-k2-2.jpg",
+   "medya/2027-02/p60-50-k2-3.jpg",
+   "medya/2027-02/p60-50-k2-4.jpg",
+   "medya/2027-02/p60-50-k2-5.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Harf değişti. Dil başka bir iş. 🧠\n\n28, 31, 32. Sırası bu. Sözlükte kalan ama senin sevdiğin eski bir kelime var mı? Yaz da bir daha yaşasın.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-02-22-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-22 10:00",
+  "medya": [
+   "medya/2027-02/p60-51-k1-1.jpg",
+   "medya/2027-02/p60-51-k1-2.jpg",
+   "medya/2027-02/p60-51-k1-3.jpg",
+   "medya/2027-02/p60-51-k1-4.jpg",
+   "medya/2027-02/p60-51-k1-5.jpg",
+   "medya/2027-02/p60-51-k1-6.jpg",
+   "medya/2027-02/p60-51-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İlk anayasa geldi. Meclis kısa sürdü. 🔍\n\nSavaş 1877’de, adı 93 Harbi. Bu da bir takvim oyunu: Rumi 1293. 31 Mart’ı hatırlayan eller havaya!\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-02-22-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-22 12:00",
+  "medya": [
+   "medya/2027-02/p60-51-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-22-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-22 15:00",
+  "medya": [
+   "medya/2027-02/p60-51-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İki Helsinki var. Arada 24 yıl. ⏳\n\n1975 Helsinki Nihai Senedi: güvenlik ve insan hakları. 1999 Helsinki Zirvesi: Türkiye’nin AB adaylığı. Kaydet, karışmasın. Sen hangisini biliyordun?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "1975",
+   "1999",
+   "İkisini de"
+  ],
+  "alt": "İki Helsinki var. Arada 24 yıl. Şıkta ikisi de çıkar."
+ },
+ {
+  "id": "2027-02-22-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-22 19:00",
+  "medya": [
+   "medya/2027-02/p60-51-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-22-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-22 19:30",
+  "medya": [
+   "medya/2027-02/p60-51-k2-1.jpg",
+   "medya/2027-02/p60-51-k2-2.jpg",
+   "medya/2027-02/p60-51-k2-3.jpg",
+   "medya/2027-02/p60-51-k2-4.jpg",
+   "medya/2027-02/p60-51-k2-5.jpg",
+   "medya/2027-02/p60-51-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Koca imparatorluk nerede başladı? 👀\n\n1299’da küçük bir beylik, sonra üç kıta. Söğüt’e giden var mı, ne hissettin?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Gittim",
+   "Gitmedim"
+  ]
+ },
+ {
+  "id": "2027-02-23-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-23 10:00",
+  "medya": [
+   "medya/2027-02/p60-52-k1-1.jpg",
+   "medya/2027-02/p60-52-k1-2.jpg",
+   "medya/2027-02/p60-52-k1-3.jpg",
+   "medya/2027-02/p60-52-k1-4.jpg",
+   "medya/2027-02/p60-52-k1-5.jpg",
+   "medya/2027-02/p60-52-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "4 kitap. Kim yazdı, hangi dilde? 📌\n\nSözlük, siyaset, vezirlik, şiir. Birini baştan sona okuyacak olsan hangisini seçerdin?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Divanü Lügati’t-Türk",
+   "Kutadgu Bilig",
+   "Siyasetname",
+   "Mesnevi"
+  ]
+ },
+ {
+  "id": "2027-02-23-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-23 12:00",
+  "medya": [
+   "medya/2027-02/p60-52-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-23-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-23 15:00",
+  "medya": [
+   "medya/2027-02/p60-52-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türkiye başvurmadı. Davet edildi. 🤔\n\nTürkiye, Milletler Cemiyeti’ne davet üzerine üye oldu. Küçük gibi görünen ama sınavda yanlış yapılan bir ayrıntı. Sen ne sanıyordun?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Başvurdu",
+   "Davet edildi"
+  ],
+  "alt": "Türkiye başvurmadı. Davet edildi. 1932."
+ },
+ {
+  "id": "2027-02-23-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-23 19:00",
+  "medya": [
+   "medya/2027-02/p60-52-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-23-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-23 19:30",
+  "medya": [
+   "medya/2027-02/p60-52-k2-1.jpg",
+   "medya/2027-02/p60-52-k2-2.jpg",
+   "medya/2027-02/p60-52-k2-3.jpg",
+   "medya/2027-02/p60-52-k2-4.jpg",
+   "medya/2027-02/p60-52-k2-5.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Amasya’da iki ayrı olay var. 🧠\n\nAynı şehir, aynı yıl, iki ayrı olay. Genelge seslenir, görüşme konuşur. Karıştırmış mıydın?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Evet",
+   "Hayır"
+  ]
+ },
+ {
+  "id": "2027-02-24-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-24 10:00",
+  "medya": [
+   "medya/2027-02/p60-53-k1-1.jpg",
+   "medya/2027-02/p60-53-k1-2.jpg",
+   "medya/2027-02/p60-53-k1-3.jpg",
+   "medya/2027-02/p60-53-k1-4.jpg",
+   "medya/2027-02/p60-53-k1-5.jpg",
+   "medya/2027-02/p60-53-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Karşısında bütün bir Haçlı donanması vardı. 🔍\n\nÇaka, Piri, Barbaros. Üç denizci, üç ayrı soru. Sence en büyüğü kim?\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Çaka Bey",
+   "Piri Reis",
+   "Barbaros"
+  ]
+ },
+ {
+  "id": "2027-02-24-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-24 12:00",
+  "medya": [
+   "medya/2027-02/p60-53-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-24-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-24 15:00",
+  "medya": [
+   "medya/2027-02/p60-53-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Kıbrıs’ta üç tarih yeter. ⏳\n\n1960 cumhuriyet, 1974 Barış Harekâtı, 1983 KKTC’nin ilanı. KKTC 1974’te ilan edilmedi, tuzak bu. Kaydet, tekrar ederken bak.\n\n#tarih #kpsstarih #ags",
+  "alt": "Kıbrıs’ta üç tarih yeter. 1960, 1974, 1983."
+ },
+ {
+  "id": "2027-02-24-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-24 19:00",
+  "medya": [
+   "medya/2027-02/p60-53-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-24-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-24 19:30",
+  "medya": [
+   "medya/2027-02/p60-53-k2-1.jpg",
+   "medya/2027-02/p60-53-k2-2.jpg",
+   "medya/2027-02/p60-53-k2-3.jpg",
+   "medya/2027-02/p60-53-k2-4.jpg",
+   "medya/2027-02/p60-53-k2-5.jpg",
+   "medya/2027-02/p60-53-k2-6.jpg",
+   "medya/2027-02/p60-53-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Devlet fabrika kurmaya başladı. 👀\n\nSümerbank kumaşından dikilmiş bir şey evinizde var mı? Annene, anneannene sor. Cevabı buraya yaz.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-02-25-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-25 10:00",
+  "medya": [
+   "medya/2027-02/p60-54-k1-1.jpg",
+   "medya/2027-02/p60-54-k1-2.jpg",
+   "medya/2027-02/p60-54-k1-3.jpg",
+   "medya/2027-02/p60-54-k1-4.jpg",
+   "medya/2027-02/p60-54-k1-5.jpg",
+   "medya/2027-02/p60-54-k1-6.jpg",
+   "medya/2027-02/p60-54-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "21 yaşında bir çağı kapattı. 📌\n\n21 yaşında bir şehir, ardından bir düzen. Sen 21 yaşındayken ne yapıyordun? Daha gelmediysen ne yapacaksın?\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-02-25-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-25 12:00",
+  "medya": [
+   "medya/2027-02/p60-54-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-25-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-25 15:00",
+  "medya": [
+   "medya/2027-02/p60-54-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir kayalık yüzünden savaş çıkacaktı. 🤔\n\nEge’de iki küçük kayalık, iki ülke silahlı çatışmanın eşiğinde. Kriz ABD’nin araya girmesiyle yatıştı. O geceyi hatırlayan var mı?\n\n#tarih #ayttarih #kpss",
+  "alt": "Bir kayalık yüzünden savaş çıkacaktı. Kardak, Ocak 1996."
+ },
+ {
+  "id": "2027-02-25-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-25 19:00",
+  "medya": [
+   "medya/2027-02/p60-54-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-25-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-25 19:30",
+  "medya": [
+   "medya/2027-02/p60-54-k2-1.jpg",
+   "medya/2027-02/p60-54-k2-2.jpg",
+   "medya/2027-02/p60-54-k2-3.jpg",
+   "medya/2027-02/p60-54-k2-4.jpg",
+   "medya/2027-02/p60-54-k2-5.jpg",
+   "medya/2027-02/p60-54-k2-6.jpg",
+   "medya/2027-02/p60-54-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "29 Ekim’de üç şey birden değişti. 🧠\n\nAd, başkan, sistem. 29 Ekim 1923’te üçü birden değişti. O akşam nerede olmak isterdin?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-02-26-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-26 10:00",
+  "medya": [
+   "medya/2027-02/p60-55-k1-1.jpg",
+   "medya/2027-02/p60-55-k1-2.jpg",
+   "medya/2027-02/p60-55-k1-3.jpg",
+   "medya/2027-02/p60-55-k1-4.jpg",
+   "medya/2027-02/p60-55-k1-5.jpg",
+   "medya/2027-02/p60-55-k1-6.jpg",
+   "medya/2027-02/p60-55-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Osmanlı bozulduğunu biliyordu. 🔍\n\nKişiye bağlı düzen, kişi gidince biter. 1600’lerden kalan bu ders sence nerede geçerli? Okul, iş, takım…\n\n#kpss #tarih #türktarihi"
+ },
+ {
+  "id": "2027-02-26-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-26 12:00",
+  "medya": [
+   "medya/2027-02/p60-55-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-26-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-26 15:00",
+  "medya": [
+   "medya/2027-02/p60-55-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Türkiye Selçuklu: İznik, sonra Konya. ⏳\n\nİlk başkent İznik. Birinci Haçlı Seferi’nde kaybedilince Konya’ya taşındı. İlk başkenti bilen parmak kaldırsın.\n\n#tarih #tarihsoruları #yks",
+  "anket": [
+   "Biliyordum",
+   "Konya sanıyordum"
+  ],
+  "alt": "Türkiye Selçuklu: İznik, sonra Konya. Şıkta önce Konya’yı görürsün."
+ },
+ {
+  "id": "2027-02-26-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-26 19:00",
+  "medya": [
+   "medya/2027-02/p60-55-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-26-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-26 19:30",
+  "medya": [
+   "medya/2027-02/p60-55-k2-1.jpg",
+   "medya/2027-02/p60-55-k2-2.jpg",
+   "medya/2027-02/p60-55-k2-3.jpg",
+   "medya/2027-02/p60-55-k2-4.jpg",
+   "medya/2027-02/p60-55-k2-5.jpg",
+   "medya/2027-02/p60-55-k2-6.jpg",
+   "medya/2027-02/p60-55-k2-7.jpg",
+   "medya/2027-02/p60-55-k2-8.jpg"
+  ],
+  "onay": true,
+  "aciklama": "90’lar: dünya baştan kuruldu. 👀\n\nAltı yıl, altı olay. 90’larda doğanlar doğduğu yılı yazsın, o yıl ne olduğunu söyleyelim.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss"
+ },
+ {
+  "id": "2027-02-27-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-27 10:00",
+  "medya": [
+   "medya/2027-02/p60-56-k1-1.jpg",
+   "medya/2027-02/p60-56-k1-2.jpg",
+   "medya/2027-02/p60-56-k1-3.jpg",
+   "medya/2027-02/p60-56-k1-4.jpg",
+   "medya/2027-02/p60-56-k1-5.jpg",
+   "medya/2027-02/p60-56-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Son halife bir ressamdı. 📌\n\nSaltanat 1922, halifelik 1924. Arada bir ressam halife vardı. Resimlerini görmüş müydün?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "Görmüştüm",
+   "Görmemiştim"
+  ]
+ },
+ {
+  "id": "2027-02-27-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-27 12:00",
+  "medya": [
+   "medya/2027-02/p60-56-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-27-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-27 15:00",
+  "medya": [
+   "medya/2027-02/p60-56-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Kazandık ama Bağdat yine gitti. 🤔\n\nKut’ül-Amare’de bir İngiliz ordusu teslim oldu. Ertesi yıl İngilizler Bağdat’ı aldı. Zafer neden kalıcı olmadı sence?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "alt": "Kazandık ama Bağdat yine gitti. 1916, 1917."
+ },
+ {
+  "id": "2027-02-27-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-27 19:00",
+  "medya": [
+   "medya/2027-02/p60-56-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-27-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-27 19:30",
+  "medya": [
+   "medya/2027-02/p60-56-k2-1.jpg",
+   "medya/2027-02/p60-56-k2-2.jpg",
+   "medya/2027-02/p60-56-k2-3.jpg",
+   "medya/2027-02/p60-56-k2-4.jpg",
+   "medya/2027-02/p60-56-k2-5.jpg",
+   "medya/2027-02/p60-56-k2-6.jpg",
+   "medya/2027-02/p60-56-k2-7.jpg",
+   "medya/2027-02/p60-56-k2-8.jpg"
+  ],
+  "onay": true,
+  "aciklama": "3 soru: Kurtuluş Savaşı. 🧠\n\nKurtuluş Savaşı’nı sular seller gibi bilenlere. Puanını yaz, takıldığın soruyu da ekle.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-02-28-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-28 10:00",
+  "medya": [
+   "medya/2027-02/p60-57-k1-1.jpg",
+   "medya/2027-02/p60-57-k1-2.jpg",
+   "medya/2027-02/p60-57-k1-3.jpg",
+   "medya/2027-02/p60-57-k1-4.jpg",
+   "medya/2027-02/p60-57-k1-5.jpg",
+   "medya/2027-02/p60-57-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Bir kanalı alsan bir imparatorluk sallanırdı. 🔍\n\nSüveyş, İstanbul, Çanakkale… Sence dünyanın en kritik geçidi hangisi?\n\n#tarih #ayttarih #kpss",
+  "anket": [
+   "Süveyş",
+   "İstanbul Boğazı",
+   "Çanakkale Boğazı"
+  ]
+ },
+ {
+  "id": "2027-02-28-h1",
+  "tur": "hikaye",
+  "zaman": "2027-02-28 12:00",
+  "medya": [
+   "medya/2027-02/p60-57-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-28-p",
+  "tur": "gorsel",
+  "zaman": "2027-02-28 15:00",
+  "medya": [
+   "medya/2027-02/p60-57-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“Ne ABD, ne SSCB” dediler. ⏳\n\nAsya ve Afrika ülkeleri iki bloktan da uzak durmak istedi. 1961’de Belgrad’da Bağlantısızlar Hareketi kuruldu. Türkiye toplantıdaydı ama harekete katılmadı. Tarafsız kalmak mümkün mü?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Mümkün",
+   "Değil"
+  ],
+  "alt": "“Ne ABD, ne SSCB” dediler. Bandung, 1955."
+ },
+ {
+  "id": "2027-02-28-h2",
+  "tur": "hikaye",
+  "zaman": "2027-02-28 19:00",
+  "medya": [
+   "medya/2027-02/p60-57-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-02-28-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-02-28 19:30",
+  "medya": [
+   "medya/2027-02/p60-57-k2-1.jpg",
+   "medya/2027-02/p60-57-k2-2.jpg",
+   "medya/2027-02/p60-57-k2-3.jpg",
+   "medya/2027-02/p60-57-k2-4.jpg",
+   "medya/2027-02/p60-57-k2-5.jpg",
+   "medya/2027-02/p60-57-k2-6.jpg",
+   "medya/2027-02/p60-57-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "1959’da kapıyı çaldık. 👀\n\n1959, 63, 96, 99, 2005. Telefon numarası gibi ezberle. Bir sonraki tarih sence kaç olur?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarihbilgisi #kpsstarih #tyt"
+ },
+ {
+  "id": "2027-03-01-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-03-01 10:00",
+  "medya": [
+   "medya/2027-03/p60-58-k1-1.jpg",
+   "medya/2027-03/p60-58-k1-2.jpg",
+   "medya/2027-03/p60-58-k1-3.jpg",
+   "medya/2027-03/p60-58-k1-4.jpg",
+   "medya/2027-03/p60-58-k1-5.jpg",
+   "medya/2027-03/p60-58-k1-6.jpg",
+   "medya/2027-03/p60-58-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Parti yoktu. Yine de tartışıyorlardı. 📌\n\nDışarıda savaş, içeride tartışma. İlk Meclis tam da buydu. Sen kürsüye çıksan ilk ne söylerdin?\n\n#tarih #tarihsoruları #yks"
+ },
+ {
+  "id": "2027-03-01-h1",
+  "tur": "hikaye",
+  "zaman": "2027-03-01 12:00",
+  "medya": [
+   "medya/2027-03/p60-58-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-03-01-p",
+  "tur": "gorsel",
+  "zaman": "2027-03-01 15:00",
+  "medya": [
+   "medya/2027-03/p60-58-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "İstanbul resmen ne zaman işgal edildi? 🤔\n\n16 Mart 1920. Mondros’tan bir buçuk yıl sonra, Misakımillî’ye cevap olarak. Sen hangi yılı işaretlerdin?\n\n#tarih #kpsstarih #ags",
+  "anket": [
+   "1918",
+   "1919",
+   "1920"
+  ],
+  "alt": "İstanbul resmen ne zaman işgal edildi? Mondros’tan hemen sonra değil."
+ },
+ {
+  "id": "2027-03-01-h2",
+  "tur": "hikaye",
+  "zaman": "2027-03-01 19:00",
+  "medya": [
+   "medya/2027-03/p60-58-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-03-01-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-03-01 19:30",
+  "medya": [
+   "medya/2027-03/p60-58-k2-1.jpg",
+   "medya/2027-03/p60-58-k2-2.jpg",
+   "medya/2027-03/p60-58-k2-3.jpg",
+   "medya/2027-03/p60-58-k2-4.jpg",
+   "medya/2027-03/p60-58-k2-5.jpg",
+   "medya/2027-03/p60-58-k2-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Eski Türkler nasıl yaşardı? 🧠\n\nKut, toy, töre, on iki hayvanlı takvim. Hangisi bugüne dönse güzel olurdu?\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Kut",
+   "Toy",
+   "Töre",
+   "Takvim"
+  ]
+ },
+ {
+  "id": "2027-03-02-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-03-02 10:00",
+  "medya": [
+   "medya/2027-03/p60-59-k1-1.jpg",
+   "medya/2027-03/p60-59-k1-2.jpg",
+   "medya/2027-03/p60-59-k1-3.jpg",
+   "medya/2027-03/p60-59-k1-4.jpg",
+   "medya/2027-03/p60-59-k1-5.jpg",
+   "medya/2027-03/p60-59-k1-6.jpg",
+   "medya/2027-03/p60-59-k1-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Lozan’da her istediğimizi almadık. 🔍\n\nMasada her şey olmaz, sıralama yaparsın. Sen olsan en çok hangisinde diretirdin?\n\n#tarihbilgisi #kpsstarih #tyt",
+  "anket": [
+   "Kapitülasyonlar",
+   "Musul",
+   "Boğazlar"
+  ]
+ },
+ {
+  "id": "2027-03-02-h1",
+  "tur": "hikaye",
+  "zaman": "2027-03-02 12:00",
+  "medya": [
+   "medya/2027-03/p60-59-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-03-02-p",
+  "tur": "gorsel",
+  "zaman": "2027-03-02 15:00",
+  "medya": [
+   "medya/2027-03/p60-59-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“Wilson Prensipleri” bir cemiyetin adıydı. ⏳\n\nZararlı cemiyetler listesinde duruyor: Mavri Mira, Etnik-i Eterya, İngiliz Muhipleri, Wilson Prensipleri. Adıyla kandıran hangisi sence?\n\n#tarih #ayttarih #kpss",
+  "alt": "“Wilson Prensipleri” bir cemiyetin adıydı. Ve millî cemiyetlerden değildi."
+ },
+ {
+  "id": "2027-03-02-h2",
+  "tur": "hikaye",
+  "zaman": "2027-03-02 19:00",
+  "medya": [
+   "medya/2027-03/p60-59-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-03-02-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-03-02 19:30",
+  "medya": [
+   "medya/2027-03/p60-59-k2-1.jpg",
+   "medya/2027-03/p60-59-k2-2.jpg",
+   "medya/2027-03/p60-59-k2-3.jpg",
+   "medya/2027-03/p60-59-k2-4.jpg",
+   "medya/2027-03/p60-59-k2-5.jpg",
+   "medya/2027-03/p60-59-k2-6.jpg",
+   "medya/2027-03/p60-59-k2-7.jpg",
+   "medya/2027-03/p60-59-k2-8.jpg"
+  ],
+  "onay": true,
+  "aciklama": "60 gündür ne öğrendin? 👀\n\nİki aydır buradaysan üçünü de görmüştün. En çok hangi paylaşım aklında kaldı? Ona göre devam edelim.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #kpsstarih #ags"
+ },
+ {
+  "id": "2027-03-03-k1",
+  "tur": "kaydirmali",
+  "zaman": "2027-03-03 10:00",
+  "medya": [
+   "medya/2027-03/p60-60-k1-1.jpg",
+   "medya/2027-03/p60-60-k1-2.jpg",
+   "medya/2027-03/p60-60-k1-3.jpg",
+   "medya/2027-03/p60-60-k1-4.jpg",
+   "medya/2027-03/p60-60-k1-5.jpg",
+   "medya/2027-03/p60-60-k1-6.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Tek günde dört büyük karar. 📌\n\n3 Mart 1924’ün yıl dönümü. Aynı gün, dört karar. Sence günlük hayatı en çok hangisi değiştirdi?\n\n#kpss #tarih #türktarihi",
+  "anket": [
+   "Halifelik",
+   "Eğitim",
+   "Vekâletler"
+  ]
+ },
+ {
+  "id": "2027-03-03-h1",
+  "tur": "hikaye",
+  "zaman": "2027-03-03 12:00",
+  "medya": [
+   "medya/2027-03/p60-60-h1-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-03-03-p",
+  "tur": "gorsel",
+  "zaman": "2027-03-03 15:00",
+  "medya": [
+   "medya/2027-03/p60-60-p-1.jpg"
+  ],
+  "onay": true,
+  "aciklama": "“Yurtta sulh, cihanda sulh.” 🤔\n\nBaşka ülkenin toprağında gözü olmamak, kendi sınırını korumak. Atatürk dönemi dış politikanın özeti. Bu söz en çok kime gönderilmeli?\n\n#tarih #tarihsoruları #yks",
+  "alt": "“Yurtta sulh, cihanda sulh.” Kısa ama bir ülkenin yolu."
+ },
+ {
+  "id": "2027-03-03-h2",
+  "tur": "hikaye",
+  "zaman": "2027-03-03 19:00",
+  "medya": [
+   "medya/2027-03/p60-60-h2-1.jpg"
+  ],
+  "onay": true
+ },
+ {
+  "id": "2027-03-03-k2",
+  "tur": "kaydirmali",
+  "zaman": "2027-03-03 19:30",
+  "medya": [
+   "medya/2027-03/p60-60-k2-1.jpg",
+   "medya/2027-03/p60-60-k2-2.jpg",
+   "medya/2027-03/p60-60-k2-3.jpg",
+   "medya/2027-03/p60-60-k2-4.jpg",
+   "medya/2027-03/p60-60-k2-5.jpg",
+   "medya/2027-03/p60-60-k2-6.jpg",
+   "medya/2027-03/p60-60-k2-7.jpg"
+  ],
+  "onay": true,
+  "aciklama": "Karışan 5 çift. Bitir, rahatla. 🧠\n\nBeş çift, beş kısa cevap. Bir de sen ekle: en çok hangi ikiliyi karıştırıyorsun? Sonrakini ondan hazırlayalım.\n\nDaha fazlası Tarih Öğren’de: App Store ve Google Play.\n\n#tarih #ayttarih #kpss"
  }
 ]

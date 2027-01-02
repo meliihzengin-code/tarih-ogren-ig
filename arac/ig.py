@@ -7,7 +7,9 @@ Değiştiren: zamanlayici [--kuru] [--simdi="YYYY-MM-DD HH:MM"]   zamanı gelen 
             yanitla <yorum_id> "metin" --evet | gizle <yorum_id> --evet
 
 Kuyruk öğesi: {"id", "tur": gorsel|kaydirmali|reels|hikaye, "zaman": "YYYY-MM-DD HH:MM" (TR),
-               "medya": ["medya/2027-01/a.jpg"] ya da ["surum:reel-1.mp4"], "aciklama", "alt", "kapak_ms", "yapay", "onay": true}
+               "medya": ["medya/2027-01/a.jpg"] ya da ["surum:reel-1.mp4"], "aciklama", "alt", "kapak_ms", "yapay",
+               "anket": ["A", "B"], "onay": true}
+"anket": gönderi, kaydırmalı ve Reels için 2-4 seçenek (en çok 25 karakter); Meta reddederse öğe anketsiz çıkar.
 JPEG depodan (raw adresi) çekilir; MP4 doğrudan Meta'ya yüklenir (GitHub sürümü "medya" eki).
 Anahtar: Mac'te Anahtar Zinciri, bulutta IG_TOKEN gizli alanı. Ekrana ve dosyaya yazılmaz.
 """
@@ -183,21 +185,35 @@ def kap(yol, **p):
     return k
 
 
+def anketli(o, kur):
+    """kur(ek) kapsayıcı kurar. Anket reddedilirse (kesin hata, yayın yok) anketsiz yeniden kurar."""
+    if o.get("anket"):
+        try:
+            return kur({"poll_attachment": anket_veri(o)})
+        except Hata as h:
+            print("anketsiz devam:", o["id"], h)
+    return kur({})
+
+
+def anket_veri(o):
+    return json.dumps({f"option_{h}": x for h, x in zip("abcd", o["anket"])}, ensure_ascii=False, separators=(",", ":"))
+
+
 def hazirla(o):
     """Meta'da kapsayıcı kurar; burada hiçbir şey yayınlanmaz."""
     m, a = o["medya"], o.get("aciklama", "")
     alt = {"alt_text": o["alt"]} if o.get("alt") else {}
     if o["tur"] == "gorsel":
-        return kap(m[0], caption=a, **alt)
+        return anketli(o, lambda ek: kap(m[0], caption=a, **alt, **ek))
     if o["tur"] == "hikaye":
         return kap(m[0], media_type="STORIES")
     if o["tur"] == "reels":
         ek = {"thumb_offset": str(o["kapak_ms"])} if o.get("kapak_ms") is not None else {}
         if o.get("yapay"):   # yapay ses/gerçekçi görüntü: Instagram'ın yapay zekâ etiketi
             ek["is_ai_generated"] = "true"
-        return kap(m[0], media_type="REELS", caption=a, share_to_feed="true", **ek)
+        return anketli(o, lambda ank: kap(m[0], media_type="REELS", caption=a, share_to_feed="true", **ek, **ank))
     cocuk = [kap(y, is_carousel_item="true", **({"media_type": "VIDEO"} if y.startswith("surum:") else {})) for y in m]
-    k = api(f"{HESAP['ig_id']}/media", veri={"media_type": "CAROUSEL", "children": ",".join(cocuk), "caption": a})["id"]
+    k = anketli(o, lambda ek: api(f"{HESAP['ig_id']}/media", veri={"media_type": "CAROUSEL", "children": ",".join(cocuk), "caption": a, **ek})["id"])
     bekle(k, 180)
     return k
 
@@ -223,6 +239,8 @@ def sorunlar(o):
         s.append("açıklama boş")
     if len(a) > 2200:
         s.append("açıklama 2.200 karakteri aşıyor")
+    if (n := o.get("anket")) is not None and (o.get("tur") == "hikaye" or not 2 <= len(n) <= 4 or any(not 1 <= len(x) <= 25 for x in n) or len(anket_veri(o)) > 200):
+        s.append("anket hatalı")
     if len(re.findall(r"#\w", a)) > 5:
         s.append("5'ten çok etiket")
     return s
